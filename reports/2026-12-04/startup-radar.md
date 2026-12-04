@@ -1,0 +1,579 @@
+# 글로벌 스타트업 & 벤처
+
+## 글로벌 스타트업 & 벤처
+
+### Northwood hits $2B valuation: Ex-Disney star’s ground station startup raises $375M from a16z and DFJ Growth - Tech Funding News — 67점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 확인 필요
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Northwood hits $2B valuation: Ex-Disney star’s ground station startup raises $375M from a16z and DFJ Growth - Tech Funding News
+
+- **투자/성장**: 2026-11-04 · 확인 필요 · 20억 달러 · 확정 · 2026-11-05 · 확인 필요 · 20억 달러 · 확정
+- **주요 투자자**: a16z
+- **점수 변화**: 67 → 67
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 다수의 확정 투자 기록
+- 주요 투자자 참여 (A16z)
+- 언론 보도 확인
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+
+**왜 주목?**
+
+단계에서 20억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다.
+
+**기사 / 출처**
+
+- **Northwood hits $2B valuation: Ex-Disney star’s ground station startup raises $375M from a16z and DFJ Growth - Tech Funding News** — 투자 유치 (2026-11-04)
+  - Northwood hits $2B valuation: Ex-Disney star’s ground station startup raises $375M from a16z and DFJ Growth - Tech Funding News
+  - Google News · 2026-11-04 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMie0FVX3lxTE90ZG5mYThZMGtRZjhxN3h6UkxrMWJFdFZIWFNyd1lZZVdhYWpfYlZSOUg5WEd1aGcwRGJyOS1ZOC1SVEtrR0JjbW56bXQ1bVl0M1RicVg0Ui00N2RSTElkemNmUjV2UWYyNmhWMjBtTW5kanMyb0FiZ2ZLaw?oc=5)
+- **Northwood hits $2B valuation: Ex-Disney star’s ground station startup raises $375M from a16z and DFJ Growth - Tech Funding News** — 투자 유치 (2026-11-05)
+  - Northwood hits $2B valuation: Ex-Disney star’s ground station startup raises $375M from a16z and DFJ Growth - Tech Funding News
+  - Google News · 2026-11-05 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMie0FVX3lxTE90ZG5mYThZMGtRZjhxN3h6UkxrMWJFdFZIWFNyd1lZZVdhYWpfYlZSOUg5WEd1aGcwRGJyOS1ZOC1SVEtrR0JjbW56bXQ1bVl0M1RicVg0Ui00N2RSTElkemNmUjV2UWYyNmhWMjBtTW5kanMyb0FiZ2ZLaw?oc=5)
+
+---
+
+### Corma $1B Valuation: $125M Series A Led by NEA - shattered.io — 66점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시리즈 A
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Corma $1B Valuation: $125M Series A Led by NEA - shattered.io
+
+- **투자/성장**: 2026-11-17 · 시리즈 A · 10억 달러 · 확정
+- **주요 투자자**: nea
+- **점수 변화**: 66 → 66
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Nea)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+
+**왜 주목?**
+
+시리즈 A 단계에서 10억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Corma $1B Valuation: $125M Series A Led by NEA - shattered.io** — 투자 유치 (2026-11-17)
+  - Corma $1B Valuation: $125M Series A Led by NEA - shattered.io
+  - Google News · 2026-11-17 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMifEFVX3lxTE5rTnBMN0R5TDlLRV96aTdORzJiVVgtMThJWGpnbF96QnJMQjBlU3U0Rkhyb1dqQnZTWmYyYUdGTDJiZjM1QW1hUDhadmZnakFtTUI5ckdma0lRQ0pJcnotV1luOVJINlFtRlRNVlVYd3NGdHd0VGF4bldCSU0?oc=5)
+
+---
+
+### Cybersecurity AI startup Corma reaches $1B valuation in about 3 months — 66점 · WATCH · INVEST · 신뢰도 67%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시리즈 A
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Three months since introducing its product, AI cybersecurity startup Corba has raised a $125 million Series A at a $1 billion valuation led by NEA.
+
+- **투자/성장**: 2026-11-17 · 시리즈 A · 10억 달러 · 확정
+- **주요 투자자**: nea
+- **점수 변화**: 66 → 66
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Nea)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+
+**왜 주목?**
+
+시리즈 A 단계에서 10억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Cybersecurity AI startup Corma reaches $1B valuation in about 3 months** — 투자 유치 (2026-11-17)
+  - Three months since introducing its product, AI cybersecurity startup Corba has raised a $125 million Series A at a $1 billion valuation led by NEA.
+  - TechCrunch · 2026-11-17 · [원문 기사 보기 →](https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/)
+
+---
+
+### Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations - TradingView — 66점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시리즈 A
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations - TradingView
+
+- **투자/성장**: 2026-11-19 · 시리즈 A · 4,700만 달러 · 확정 · 2026-11-20 · 시리즈 A · 4,700만 달러 · 확정
+- **주요 투자자**: gv
+- **점수 변화**: 66 → 66
+
+**근거**
+
+- 복수의 투자 유치 신호
+- 상당 규모 투자 유치 (2,500만 달러 이상)
+- 다수의 확정 투자 기록
+- 주요 투자자 참여 (Gv)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+
+**왜 주목?**
+
+시리즈 A 단계에서 4,700만 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Labs** — 투자 유치 (2026-11-19)
+  - Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations - TradingView
+  - Google News · 2026-11-19 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORlExTDI4WnpUN2NBSDRncFpFcktrdmc3QjhIVVcySU5qcWt2MU1pTFVldTVsckJfMU1kcGFLaUFVbFQyVEF4NEl3NlhfdnhYdWY3ZGRQazl0ai1DWUZqUzBocHoxZDgtRGsxYVhfR1dHQXo3VXhJamx2TnUzTi02YWsydGltaktaaFZRRUptNGRJYkNIaWt4cHdpNlFHa3dLclg5OEVfWlpyekI0RWFLNGxBZURtMm1QRmFnbE1nRGx0Y20wRXBsaENJb0VCR2M4SmZzMnpVQXJUVW80UW1RbVVPY3c5bTNh?oc=5)
+- **Labs** — 투자 유치 (2026-11-20)
+  - Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations - TradingView
+  - Google News · 2026-11-20 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORlExTDI4WnpUN2NBSDRncFpFcktrdmc3QjhIVVcySU5qcWt2MU1pTFVldTVsckJfMU1kcGFLaUFVbFQyVEF4NEl3NlhfdnhYdWY3ZGRQazl0ai1DWUZqUzBocHoxZDgtRGsxYVhfR1dHQXo3VXhJamx2TnUzTi02YWsydGltaktaaFZRRUptNGRJYkNIaWt4cHdpNlFHa3dLclg5OEVfWlpyekI0RWFLNGxBZURtMm1QRmFnbE1nRGx0Y20wRXBsaENJb0VCR2M4SmZzMnpVQXJUVW80UW1RbVVPY3c5bTNh?oc=5)
+
+---
+
+### Stoke Space’s latest funding round nears $1.13B, SEC filing shows - GeekWire — 66점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 상장
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: STABLE(안정) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Stoke Space’s latest funding round nears $1.13B, SEC filing shows - GeekWire
+
+- **투자/성장**: 2026-12-03 · 상장 · 약 11.3억 달러 · 확정
+- **주요 투자자**: nea
+- **점수 변화**: 66 → 66
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Nea)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+
+**왜 주목?**
+
+상장 단계에서 약 11.3억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Stoke Space’s latest funding round nears $1.13B, SEC filing shows - GeekWire** — 투자 유치 (2026-12-03)
+  - Stoke Space’s latest funding round nears $1.13B, SEC filing shows - GeekWire
+  - Google News · 2026-12-03 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0VnaGNWd3NxM3V6WFhGM2JxMVJJbDczd3BZc19nQk9pYWhocmJHdmlaeE4tQVg1dHlyZ0JzUmc5U1oyYnNseGR5bEdWUGZ1allhNnltZ2FDREQ2UjNZYTNDdk8xT2RnVTUtODlpbU1WYUJJeERJYVNRRzl1TnY5ZFdFdVlKM3g4MTZibWlxTTBqV1Y3a3RWNg?oc=5)
+
+---
+
+### Jeff Dean’s Discovery Loop Raises $1.2 Billion Seed Round Led by Radical Ventures and Khosla Ventures - HedgeCo.Net — 66점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시드(Seed)
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: STABLE(안정) · 생애주기: WATCH(관찰)
+- 신규/재확인: 신규
+
+> Jeff Dean’s Discovery Loop Raises $1.2 Billion Seed Round Led by Radical Ventures and Khosla Ventures - HedgeCo.Net
+
+- **투자/성장**: 2026-12-04 · 시드(Seed) · 12억 달러 · 확정
+- **주요 투자자**: khosla ventures
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Khosla ventures)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+
+**왜 주목?**
+
+시드 단계에서 12억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Jeff Dean’s Discovery Loop Raises $1.2 Billion Seed Round Led by Radical Ventures and Khosla Ventures - HedgeCo.Net** — 투자 유치 (2026-12-04)
+  - Jeff Dean’s Discovery Loop Raises $1.2 Billion Seed Round Led by Radical Ventures and Khosla Ventures - HedgeCo.Net
+  - Google News · 2026-12-04 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYldUbGI2cG9UQllhcWMtTUtEWUFlNkFhWHpsZ3czd0dRZWFHdE5UeFBXWHRZMHNCdVhRWXJILUZVQ0lyRXNiTmEzY2otRzRmUklqeDloNVJJODNiUFpPRWN6M19GTEZWT1cxLXZjeWl6OGhHbC1wMFpwYkVLUDlwSElyTy14eXJXR2IzNk80aWFzVjlQMTVoemZpNHF5T0IxY3doMGdqM2NvQm8xN2tJUENnZkE3WkNvN3ZUT2ktZUNVZl9GSEhwRHRMUGduT2lnazFR?oc=5)
+
+---
+
+### Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE — 66점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치, 연구 발표
+- 단계: 시드(Seed)
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: STABLE(안정) · 생애주기: WATCH(관찰)
+- 신규/재확인: 신규
+
+> Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE
+
+- **투자/성장**: 2026-12-04 · 시드(Seed) · 12억 달러 · 확정
+- **주요 투자자**: accel
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Accel)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+
+**왜 주목?**
+
+시드 단계에서 12억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE** — 투자 유치 (2026-12-04)
+  - Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE
+  - Google News · 2026-12-04 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3ZXZi1idHpfREV4UmpseEY2alV6bzMxVTc1STAyUzFyUXpfZ2RuSndkS3hKenVjRlpwcEthZGwyREJBUG9jd0thOHllajZFTS1zRkpGMDhUeExMYXAzWWVVVnNQSkxENkNDaGt1OGRqekdiR2cwSGNneXZwWUJTZmNaZlFkM01GdGFvbWlnWGlZakhKaUx3NUVVS2RxeGpZMVc1S2VGcXVyRlFvS1Ruc3BNZjZQcjJMalk4?oc=5)
+- **Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE** — 연구 발표 (2026-12-04)
+  - Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE
+  - Google News · 2026-12-04 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3ZXZi1idHpfREV4UmpseEY2alV6bzMxVTc1STAyUzFyUXpfZ2RuSndkS3hKenVjRlpwcEthZGwyREJBUG9jd0thOHllajZFTS1zRkpGMDhUeExMYXAzWWVVVnNQSkxENkNDaGt1OGRqekdiR2cwSGNneXZwWUJTZmNaZlFkM01GdGFvbWlnWGlZakhKaUx3NUVVS2RxeGpZMVc1S2VGcXVyRlFvS1Ruc3BNZjZQcjJMalk4?oc=5)
+
+---
+
+### Science Corporation’s brain tech is worth $3.5 billion after new funding — 64점 · WATCH · INVEST · 신뢰도 54%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 성장 후기
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+
+- **투자/성장**: 2026-11-27 · 성장 후기 · 35억 달러 · 확정 · 2026-11-28 · 성장 후기 · 35억 달러 · 확정 · 2026-11-29 · 성장 후기 · 35억 달러 · 확정
+- **점수 변화**: 64 → 64
+
+**근거**
+
+- 다수의 투자 유치 신호/출처
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 다수의 확정 투자 기록
+- 언론 보도 증가
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+
+**왜 주목?**
+
+성장 후기 단계에서 35억 달러 규모의 투자 유치가 확인됐습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자금 출처(주요 VC)가 확인되지 않았습니다.
+
+**기사 / 출처**
+
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-24)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-24 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-25)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-25 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-26)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-26 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-27)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-27 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-28)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-28 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-29)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-29 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+
+---
+
+### AI Inference Startup Fal Raises Capital At $16 Billion Valuation- Bloomberg News - TradingView — 63점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 확인 필요
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> AI Inference Startup Fal Raises Capital At $16 Billion Valuation- Bloomberg News - TradingView
+
+- **투자/성장**: 2026-11-04 · 확인 필요 · 160억 달러 · 확정
+- **주요 투자자**: gv
+- **점수 변화**: 63 → 63
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Gv)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+
+**왜 주목?**
+
+단계에서 160억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다.
+
+**기사 / 출처**
+
+- **Fal** — 투자 유치 (2026-11-04)
+  - AI Inference Startup Fal Raises Capital At $16 Billion Valuation- Bloomberg News - TradingView
+  - Google News · 2026-11-04 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMi4gFBVV95cUxONS1fbjJFTndrTDdzTGV5ajdJeUZXdG80eEtQbkwyV05tRGRGZWgxZHNkc3ExN3hvdURMR1BkWFB5ckZoMkJoQXQyd25vTTRHUzFDWUdDMnBhZ2VvdkJIOGFGUzZ2U3pHOEp2QlhUZzdyZzBYQkZnazlVdXkwaExmQWhDakVBZ0diZGF6LUV4eXVQY3BCQXlZbTlwMDN6d2VCSWxCRExzX1JabWh5RHZhaVgxUTlnTFR2WUxxVmt1c1lVZmxBZnNmZF84M1FRS0pTOV9EVk5Kd3FQQjFna0lCMVRB?oc=5)
+
+---
+
+### Drone delivery startup Zipline valued at $21.5 billion in latest funding round - TradingView — 63점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 확인 필요
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Drone delivery startup Zipline valued at $21.5 billion in latest funding round - TradingView
+
+- **투자/성장**: 2026-11-06 · 확인 필요 · 215억 달러 · 확정
+- **주요 투자자**: gv
+- **점수 변화**: 63 → 63
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Gv)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+
+**왜 주목?**
+
+단계에서 215억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다.
+
+**기사 / 출처**
+
+- **Drone delivery startup Zipline valued at $21.5 billion in latest funding round - TradingView** — 투자 유치 (2026-11-06)
+  - Drone delivery startup Zipline valued at $21.5 billion in latest funding round - TradingView
+  - Google News · 2026-11-06 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWElWZkFaSnRhVEd0VlpkaHlQS0h6X3ZQWlh5Qi1XREV1ZV81N2k1YlpSTDU2R2J4N0J0RVc2Z0FyekNUS3NPdThHY1BnSjBBMmFrZzZQMzlCcHE1aUZYX0RPeGp6RFVzbUg4RnZqNUZ3bXhmT0NUV0djU1F0d2g5NXFVWmRpR0dGdExiV3ZqMUVNeTBleVRiTnBUaFNrZm1SakR2eVpxcG9JTHVhY1ZVOENfeEJjTVFtT091QzdxNjcyVnowU29xMkRkbmN3ekNpSUd1a25ZQ0hUdlJ2U0RFbg?oc=5)
+
+---
+
+### Vuun raises $525K pre-seed round led by 500 Global - LatamList — 63점 · WATCH · INVEST · 신뢰도 63%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시드 전 단계(Pre-Seed)
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Vuun raises $525K pre-seed round led by 500 Global - LatamList
+
+- **투자/성장**: 2026-11-18 · 시드 전 단계(Pre-Seed) · 53만 달러 · 확정
+- **주요 투자자**: 500 global
+- **액셀러레이터**: 500 global
+- **점수 변화**: 63 → 63
+
+**근거**
+
+- 투자 유치 신호
+- 주요 투자자 참여 (500 global)
+- 액셀러레이터 출신 (500 global)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 4종
+
+**왜 주목?**
+
+시드 전 단계 단계에서 53만 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 유명 액셀러레이터 출신이라는 신호가 있습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Vuun** — 투자 유치 (2026-11-18)
+  - Vuun raises $525K pre-seed round led by 500 Global - LatamList
+  - Google News · 2026-11-18 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMifEFVX3lxTE94T2I1RjMyUlAtWkpGVHBwS3B6SVdBUUN2NEZQZ3JvTHZTelQwVzJualRsekd6cDQwQWlBdVV0Mk5sdHMxQXJ5Wlk5ZWxCOXZmZFdDNTlUaEx3bHVNOTg2U3BzQVlVVDRzWXNmN2kzLVVOaWFzVkQtd1NubkfSAYIBQVVfeXFMUFJ3ZUU1Ny1wWWtRbUw0V3BrQUkzb1dONUI4MmdNMl8tS3ZDdmIzWnljQkRHNmJsR0p0V004VjBHanhhaGdfeURreGtFZ0Mzc2tVcjNqdWxkOW5yNmdEdUZab0JDV2FMd3F1S24xdzBFSzBqMFZrRm5IbjhqUzJaNjlaUQ?oc=5)
+
+---
+
+### Corporate-Card Startup Ramp Raising Funds At $70 Billion Valuation - WSJ - TradingView — 63점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 확인 필요
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Corporate-Card Startup Ramp Raising Funds At $70 Billion Valuation - WSJ - TradingView
+
+- **투자/성장**: 2026-11-18 · 확인 필요 · 700억 달러 · 확정
+- **주요 투자자**: gv
+- **점수 변화**: 63 → 63
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Gv)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+
+**왜 주목?**
+
+단계에서 700억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다.
+
+**기사 / 출처**
+
+- **Corporate-Card Startup Ramp Raising Funds At $70 Billion Valuation - WSJ - TradingView** — 투자 유치 (2026-11-18)
+  - Corporate-Card Startup Ramp Raising Funds At $70 Billion Valuation - WSJ - TradingView
+  - Google News · 2026-11-18 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSVRiZm5oS0oyeXNUX0UwWUZYU213WDFLUXgxb3ZHekpsT3JaQmtWckR4Q29JNzlfWk5YWHJJbmtnMERzY2V2QTQwNUZmZmR1dWE5TmwxRmhsQnRPa0hsLTdHdVlDUGsxNXpUanlydVJ1dHJtYVc2R2s3Y0RoTmZ2Q0hMb2gwdlBVM0g2cTRDMlpYeFZkblJOcU0yR3NGQTFTU01DR0V5TDRBMGtLNW1NdWM1QzI5R1c5bFc0M3ZMcnpaNjNpNVZJSFlfbzFhNHc2WjNqSlRR?oc=5)
+
+---
+
