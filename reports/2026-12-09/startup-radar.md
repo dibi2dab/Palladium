@@ -1,0 +1,595 @@
+# 글로벌 스타트업 & 벤처
+
+## 글로벌 스타트업 & 벤처
+
+### Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations - TradingView — 72점 · ATTENTION · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시리즈 A
+- 판정: ATTENTION
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: EMERGING(급부상)
+- 신규/재확인: 재확인
+
+> Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations - TradingView
+
+- **투자/성장**: 2026-11-19 · 시리즈 A · 4,700만 달러 · 확정 · 2026-11-20 · 시리즈 A · 4,700만 달러 · 확정
+- **주요 투자자**: gv
+- **점수 변화**: 67 → 72 (+5)
+
+**근거**
+
+- 복수의 투자 유치 신호
+- 상당 규모 투자 유치 (2,500만 달러 이상)
+- 다수의 확정 투자 기록
+- 주요 투자자 참여 (Gv)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+시리즈 A 단계에서 4,700만 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Labs** — 투자 유치 (2026-11-19)
+  - Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations - TradingView
+  - Google News · 2026-11-19 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORlExTDI4WnpUN2NBSDRncFpFcktrdmc3QjhIVVcySU5qcWt2MU1pTFVldTVsckJfMU1kcGFLaUFVbFQyVEF4NEl3NlhfdnhYdWY3ZGRQazl0ai1DWUZqUzBocHoxZDgtRGsxYVhfR1dHQXo3VXhJamx2TnUzTi02YWsydGltaktaaFZRRUptNGRJYkNIaWt4cHdpNlFHa3dLclg5OEVfWlpyekI0RWFLNGxBZURtMm1QRmFnbE1nRGx0Y20wRXBsaENJb0VCR2M4SmZzMnpVQXJUVW80UW1RbVVPY3c5bTNh?oc=5)
+- **Labs** — 투자 유치 (2026-11-20)
+  - Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations - TradingView
+  - Google News · 2026-11-20 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMi6AFBVV95cUxORlExTDI4WnpUN2NBSDRncFpFcktrdmc3QjhIVVcySU5qcWt2MU1pTFVldTVsckJfMU1kcGFLaUFVbFQyVEF4NEl3NlhfdnhYdWY3ZGRQazl0ai1DWUZqUzBocHoxZDgtRGsxYVhfR1dHQXo3VXhJamx2TnUzTi02YWsydGltaktaaFZRRUptNGRJYkNIaWt4cHdpNlFHa3dLclg5OEVfWlpyekI0RWFLNGxBZURtMm1QRmFnbE1nRGx0Y20wRXBsaENJb0VCR2M4SmZzMnpVQXJUVW80UW1RbVVPY3c5bTNh?oc=5)
+
+---
+
+### Stoke Space’s latest funding round nears $1.13B, SEC filing shows - GeekWire — 72점 · ATTENTION · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 상장
+- 판정: ATTENTION
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: EMERGING(급부상)
+- 신규/재확인: 재확인
+
+> Stoke Space’s latest funding round nears $1.13B, SEC filing shows - GeekWire
+
+- **투자/성장**: 2026-12-03 · 상장 · 약 11.3억 달러 · 확정
+- **주요 투자자**: nea
+- **점수 변화**: 67 → 72 (+5)
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Nea)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+상장 단계에서 약 11.3억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Stoke Space’s latest funding round nears $1.13B, SEC filing shows - GeekWire** — 투자 유치 (2026-12-03)
+  - Stoke Space’s latest funding round nears $1.13B, SEC filing shows - GeekWire
+  - Google News · 2026-12-03 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0VnaGNWd3NxM3V6WFhGM2JxMVJJbDczd3BZc19nQk9pYWhocmJHdmlaeE4tQVg1dHlyZ0JzUmc5U1oyYnNseGR5bEdWUGZ1allhNnltZ2FDREQ2UjNZYTNDdk8xT2RnVTUtODlpbU1WYUJJeERJYVNRRzl1TnY5ZFdFdVlKM3g4MTZibWlxTTBqV1Y3a3RWNg?oc=5)
+
+---
+
+### AI startup with Cincinnati ties lands $60M Series B, led by Anthropic-backer Lightspeed Venture Partners - The Business Journals — 72점 · ATTENTION · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시리즈 B
+- 판정: ATTENTION
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: EMERGING(급부상)
+- 신규/재확인: 재확인
+
+> AI startup with Cincinnati ties lands $60M Series B, led by Anthropic-backer Lightspeed Venture Partners - The Business Journals
+
+- **투자/성장**: 2026-12-04 · 시리즈 B · 6,000만 달러 · 확정 · 2026-12-05 · 시리즈 B · 6,000만 달러 · 확정
+- **주요 투자자**: lightspeed venture, lightspeed
+- **점수 변화**: 67 → 72 (+5)
+
+**근거**
+
+- 복수의 투자 유치 신호
+- 상당 규모 투자 유치 (2,500만 달러 이상)
+- 다수의 확정 투자 기록
+- 주요 투자자 참여 (Lightspeed venture, Lightspeed)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+시리즈 B 단계에서 6,000만 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **ties** — 투자 유치 (2026-12-04)
+  - AI startup with Cincinnati ties lands $60M Series B, led by Anthropic-backer Lightspeed Venture Partners - The Business Journals
+  - Google News · 2026-12-04 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkRwY2wxS3RTOGZqWklFNmNxZk1HSm9wRDAwZFpYVmRjOVRWZ2syX3N6X0VvR1R5RWhyNTJXd1BCbk5EcnNjSDFJeGxqSGFTYTFkem5Idlh0Z2o3RFY5S0hPckRzWjkzaW1iLXpIRXhLVE8wcDRjMXFaZ1JEWGxHZmRleFFTVmh3NldvVW1obDd2TVJ1bDVoUEtibXZOWDhxUnkxRmRWN3dOa3I4dF9J?oc=5)
+- **ties** — 투자 유치 (2026-12-05)
+  - AI startup with Cincinnati ties lands $60M Series B, led by Anthropic-backer Lightspeed Venture Partners - The Business Journals
+  - Google News · 2026-12-05 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkRwY2wxS3RTOGZqWklFNmNxZk1HSm9wRDAwZFpYVmRjOVRWZ2syX3N6X0VvR1R5RWhyNTJXd1BCbk5EcnNjSDFJeGxqSGFTYTFkem5Idlh0Z2o3RFY5S0hPckRzWjkzaW1iLXpIRXhLVE8wcDRjMXFaZ1JEWGxHZmRleFFTVmh3NldvVW1obDd2TVJ1bDVoUEtibXZOWDhxUnkxRmRWN3dOa3I4dF9J?oc=5)
+
+---
+
+### Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE — 72점 · ATTENTION · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치, 연구 발표
+- 단계: 시드(Seed)
+- 판정: ATTENTION
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: EMERGING(급부상)
+- 신규/재확인: 재확인
+
+> Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE
+
+- **투자/성장**: 2026-12-04 · 시드(Seed) · 12억 달러 · 확정
+- **주요 투자자**: accel
+- **점수 변화**: 67 → 72 (+5)
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Accel)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+시드 단계에서 12억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE** — 투자 유치 (2026-12-04)
+  - Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE
+  - Google News · 2026-12-04 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3ZXZi1idHpfREV4UmpseEY2alV6bzMxVTc1STAyUzFyUXpfZ2RuSndkS3hKenVjRlpwcEthZGwyREJBUG9jd0thOHllajZFTS1zRkpGMDhUeExMYXAzWWVVVnNQSkxENkNDaGt1OGRqekdiR2cwSGNneXZwWUJTZmNaZlFkM01GdGFvbWlnWGlZakhKaUx3NUVVS2RxeGpZMVc1S2VGcXVyRlFvS1Ruc3BNZjZQcjJMalk4?oc=5)
+- **Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE** — 연구 발표 (2026-12-04)
+  - Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE
+  - Google News · 2026-12-04 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3ZXZi1idHpfREV4UmpseEY2alV6bzMxVTc1STAyUzFyUXpfZ2RuSndkS3hKenVjRlpwcEthZGwyREJBUG9jd0thOHllajZFTS1zRkpGMDhUeExMYXAzWWVVVnNQSkxENkNDaGt1OGRqekdiR2cwSGNneXZwWUJTZmNaZlFkM01GdGFvbWlnWGlZakhKaUx3NUVVS2RxeGpZMVc1S2VGcXVyRlFvS1Ruc3BNZjZQcjJMalk4?oc=5)
+
+---
+
+### Covenant: Cruise missile startup raises $500 million in Series C funding round - Table.Briefings — 72점 · ATTENTION · INVEST · 신뢰도 62%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시리즈 C
+- 판정: ATTENTION
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: STABLE(안정) · 생애주기: EMERGING(급부상)
+- 신규/재확인: 재확인
+
+> Covenant: Cruise missile startup raises $500 million in Series C funding round - Table.Briefings
+
+- **투자/성장**: 2026-12-07 · 시리즈 C · 5억 달러 · 확정
+- **점수 변화**: 67 → 72 (+5)
+
+**근거**
+
+- 다수의 투자 유치 신호/출처
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 언론 보도 확인
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+- 교차 출처 확인: 2곳
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+시리즈 C 단계에서 5억 달러 규모의 투자 유치가 확인됐습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자금 출처(주요 VC)가 확인되지 않았습니다.
+
+**기사 / 출처**
+
+- **Covenant: Cruise missile startup raises $500 million in Series C funding round - Table.Briefings** — 투자 유치 (2026-12-07)
+  - Covenant: Cruise missile startup raises $500 million in Series C funding round - Table.Briefings
+  - Google News · 2026-12-07 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzVZVGMyRWlzZEU5Z24yZGZWZGZXWkVTZHdBTFdlWGQwU0VnRXh6MXBCOXpCdXFyR09FTTdDVGk5MDd6M096VXhrUmwyRFpWbUVMRXF2eEFTM0ZuTFN5ZDhQRkZyci1FMEdvQlFSX2NmaEhEMlRuQzBTNXI1YzBRUGVsV1pMN1BQVkMxZ1RMbkVoTjRBY0RJX1JPdi1YYnhFdGdqaVRHejMxTXNFRy1tbXRSWQ?oc=5)
+
+---
+
+### Science Corporation’s brain tech is worth $3.5 billion after new funding — 70점 · ATTENTION · INVEST · 신뢰도 54%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 성장 후기
+- 판정: ATTENTION
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: EMERGING(급부상)
+- 신규/재확인: 재확인
+
+> Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+
+- **투자/성장**: 2026-11-27 · 성장 후기 · 35억 달러 · 확정 · 2026-11-28 · 성장 후기 · 35억 달러 · 확정 · 2026-11-29 · 성장 후기 · 35억 달러 · 확정
+- **점수 변화**: 65 → 70 (+5)
+
+**근거**
+
+- 다수의 투자 유치 신호/출처
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 다수의 확정 투자 기록
+- 언론 보도 증가
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+성장 후기 단계에서 35억 달러 규모의 투자 유치가 확인됐습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자금 출처(주요 VC)가 확인되지 않았습니다.
+
+**기사 / 출처**
+
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-24)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-24 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-25)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-25 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-26)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-26 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-27)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-27 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-28)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-28 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+- **Science Corporation’s brain tech is worth $3.5 billion after new funding** — 투자 유치 (2026-11-29)
+  - Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
+  - TechCrunch · 2026-11-29 · [원문 기사 보기 →](https://techcrunch.com/2026/11/17/science-corporations-brain-tech-is-worth-3-5-billion-after-new-funding/)
+
+---
+
+### Vuun raises $525K pre-seed round led by 500 Global - LatamList — 69점 · WATCH · INVEST · 신뢰도 63%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시드 전 단계(Pre-Seed)
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Vuun raises $525K pre-seed round led by 500 Global - LatamList
+
+- **투자/성장**: 2026-11-18 · 시드 전 단계(Pre-Seed) · 53만 달러 · 확정
+- **주요 투자자**: 500 global
+- **액셀러레이터**: 500 global
+- **점수 변화**: 64 → 69 (+5)
+
+**근거**
+
+- 투자 유치 신호
+- 주요 투자자 참여 (500 global)
+- 액셀러레이터 출신 (500 global)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 4종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+시드 전 단계 단계에서 53만 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 유명 액셀러레이터 출신이라는 신호가 있습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **Vuun** — 투자 유치 (2026-11-18)
+  - Vuun raises $525K pre-seed round led by 500 Global - LatamList
+  - Google News · 2026-11-18 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMifEFVX3lxTE94T2I1RjMyUlAtWkpGVHBwS3B6SVdBUUN2NEZQZ3JvTHZTelQwVzJualRsekd6cDQwQWlBdVV0Mk5sdHMxQXJ5Wlk5ZWxCOXZmZFdDNTlUaEx3bHVNOTg2U3BzQVlVVDRzWXNmN2kzLVVOaWFzVkQtd1NubkfSAYIBQVVfeXFMUFJ3ZUU1Ny1wWWtRbUw0V3BrQUkzb1dONUI4MmdNMl8tS3ZDdmIzWnljQkRHNmJsR0p0V004VjBHanhhaGdfeURreGtFZ0Mzc2tVcjNqdWxkOW5yNmdEdUZab0JDV2FMd3F1S24xdzBFSzBqMFZrRm5IbjhqUzJaNjlaUQ?oc=5)
+
+---
+
+### Corporate-Card Startup Ramp Raising Funds At $70 Billion Valuation - WSJ - TradingView — 69점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 확인 필요
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Corporate-Card Startup Ramp Raising Funds At $70 Billion Valuation - WSJ - TradingView
+
+- **투자/성장**: 2026-11-18 · 확인 필요 · 700억 달러 · 확정
+- **주요 투자자**: gv
+- **점수 변화**: 64 → 69 (+5)
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Gv)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+단계에서 700억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다.
+
+**기사 / 출처**
+
+- **Corporate-Card Startup Ramp Raising Funds At $70 Billion Valuation - WSJ - TradingView** — 투자 유치 (2026-11-18)
+  - Corporate-Card Startup Ramp Raising Funds At $70 Billion Valuation - WSJ - TradingView
+  - Google News · 2026-11-18 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSVRiZm5oS0oyeXNUX0UwWUZYU213WDFLUXgxb3ZHekpsT3JaQmtWckR4Q29JNzlfWk5YWHJJbmtnMERzY2V2QTQwNUZmZmR1dWE5TmwxRmhsQnRPa0hsLTdHdVlDUGsxNXpUanlydVJ1dHJtYVc2R2s3Y0RoTmZ2Q0hMb2gwdlBVM0g2cTRDMlpYeFZkblJOcU0yR3NGQTFTU01DR0V5TDRBMGtLNW1NdWM1QzI5R1c5bFc0M3ZMcnpaNjNpNVZJSFlfbzFhNHc2WjNqSlRR?oc=5)
+
+---
+
+### AI coding platform Cognition embarks on new $2B funding round: report - TradingView — 69점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 확인 필요
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> AI coding platform Cognition embarks on new $2B funding round: report - TradingView
+
+- **투자/성장**: 2026-11-21 · 확인 필요 · 20억 달러 · 확정
+- **주요 투자자**: gv
+- **점수 변화**: 64 → 69 (+5)
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Gv)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+단계에서 20억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다.
+
+**기사 / 출처**
+
+- **AI coding platform Cognition embarks on new $2B funding round: report - TradingView** — 투자 유치 (2026-11-21)
+  - AI coding platform Cognition embarks on new $2B funding round: report - TradingView
+  - Google News · 2026-11-21 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMiygFBVV95cUxQSzFSdHUwOGVNOHlsQ0x3T3Vwa0FxNWdwcHJycWRkZ1RIWDdUa2IyRDhmNUJodnB5V1RDYTJtM09wb09peTc4Y3R4N054dkJVZzktdkJ4cXN2b2ZKbFhVWjNkSmozZk10TzJsdGFIbkpTVHYyMDhOaWhhYmVRTVN6Tk1IMkluVkp0Zlc1ODJWMEZZOVB0b3JQN1ZXbmVoLUwzUFdMU2VnWGdCdDJwbUJ6UXV3bHNPZVNYeGNvcVY3eHRGV3RsWFVPMUNR?oc=5)
+
+---
+
+### YC-backed elbic raises €2.7 million to keep European customer calls off US servers with sovereign voice AI — 69점 · WATCH · INVEST · 신뢰도 63%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시드 전 단계(Pre-Seed)
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> elbic, a Berlin-based voice AI startup formerly known as KugelAudio, has raised €2.7 million in a pre-Seed round. The round was led by London-based Repeat Ventures, with participation from San Franci
+
+- **투자/성장**: 2026-11-25 · 시드 전 단계(Pre-Seed) · 270만 유로 · 확정
+- **주요 투자자**: y combinator
+- **액셀러레이터**: y combinator
+- **점수 변화**: 64 → 69 (+5)
+
+**근거**
+
+- 투자 유치 신호
+- 주요 투자자 참여 (Y combinator)
+- 액셀러레이터 출신 (Y combinator)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 4종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+시드 전 단계 단계에서 270만 유로 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 유명 액셀러레이터 출신이라는 신호가 있습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **YC-backed** — 투자 유치 (2026-11-25)
+  - elbic, a Berlin-based voice AI startup formerly known as KugelAudio, has raised €2.7 million in a pre-Seed round. The round was led by London-based Repeat Ventures, with participation from San Francis
+  - EU Startups · 2026-11-25 · [원문 기사 보기 →](https://www.eu-startups.com/2026/11/yc-backed-elbic-raises-e2-7-million-to-keep-european-customer-calls-off-us-servers-with-sovereign-voice-ai/)
+
+---
+
+### Ant’s OceanBase Nears Close of $600 Million Funding Round - Caixin Global — 69점 · WATCH · INVEST · 신뢰도 59%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 확인 필요
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Ant’s OceanBase Nears Close of $600 Million Funding Round - Caixin Global
+
+- **투자/성장**: 2026-12-02 · 확인 필요 · 6억 달러 · 확정
+- **주요 투자자**: nea
+- **점수 변화**: 64 → 69 (+5)
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (Nea)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+단계에서 6억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다.
+
+**기사 / 출처**
+
+- **Ant’s OceanBase Nears Close of $600 Million Funding Round - Caixin Global** — 투자 유치 (2026-12-02)
+  - Ant’s OceanBase Nears Close of $600 Million Funding Round - Caixin Global
+  - Google News · 2026-12-02 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0Qwc1QwbmVhaHEzMUNHU1lOaU53NmhfeU5MS1M3TFdxWXVLMFl2ZnFRWG5zV0o3Y3M5WEhpUENtTlVqcGlmZEpIdWx0MHhfZ29tLW4tXzcyQmY3UlB5b0NCS3B3dVFaV21zY0FCbDVfUlI4V3NUeHg5c3JyRElJZmNEb0hsdGlyN1ltX3ZmUUQ2MVpnRHBTRk04RExhTERkN0UyTU1SMjVJU0RYdG5J?oc=5)
+
+---
+
+### AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst — 69점 · WATCH · INVEST · 신뢰도 67%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 확인 필요
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.
+
+- **투자/성장**: 2026-12-02 · 확인 필요 · 5억 달러 · 확정
+- **주요 투자자**: general catalyst
+- **점수 변화**: 64 → 69 (+5)
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 주요 투자자 참여 (General catalyst)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+단계에서 5억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다.
+
+**기사 / 출처**
+
+- **Global** — 투자 유치 (2026-12-02)
+  - Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.
+  - TechCrunch · 2026-12-02 · [원문 기사 보기 →](https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/)
+
+---
+
