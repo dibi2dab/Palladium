@@ -1,0 +1,14 @@
+# 국내 진입 후보 (Market Entry)
+
+> 한국 뉴스에서 다뤄진 글로벌 제품/기업. 진입 시점 판단은 후보 수준입니다.
+
+- **[VC's](https://news.google.com/rss/articles/CBMigAFBVV95cUxPY20zOWtFRUptWnhRSlhNQ1l2dllNNUt4aWUxdjlfbU1OMnVmOGtUeHN6aG1OcW9RanNPQmFGUUdVX1ZqX19HRFBKTlVURmhYQlNxdml6RmtSWE5nSmhRQ3YxMkUzMUZ5SDRfTXJRXy1qWXdXcGhqTktyeGp1X0V6MQ?oc=5)** (점수 27, 신뢰도 34%) — [VC's Pick]韓 상륙한 리걸테크 '레고라', 시리즈E 투자 유치 - 이데일리
+- **[Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRnZaOC1sRmVFQktJZnNhMUtmM2RnRy1DYnFuOG5wSkRXTFJnRlhCb1Zhc1MzUDRxUTVjVWdqU2VKNmpFTkxtT0Y5SU9xaXFFeUFnR09MeGVTSnBibk1VU2dMWDVzdEd0YXBsekxOblpvb0VIZ1ZGckpIdWxMeGVvbGczMF9GemdIUXMtNDU0RDJoOTFR0gGUAUFVX3lxTE9Gdlo4LWxGZUVCS0lmc2ExS2YzZGdHLUNicW44bnBKRFdMUmdGWEJvVmFzUzNQNHFRNWNVZ2pTZUo2akVOTG1PRjlJT3FpcUV5QWdHT0x4ZVNKcGJuTVVTZ0xYNXN0R3RhcGx6TE5uWm9vRUhnVkZySkh1bEx4ZW9sZzMwX0Z6Z0hRcy00NTREMmg5MVE?oc=5)** (점수 21, 신뢰도 46%) — [인터뷰] 션 유 이뱅스 부사장 “결제 현지화로 K콘텐츠·뷰티 신흥시장 진출 지원” - 조선비즈 - Chosunbiz
+- **[Razer](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mMG13cGtkN3pVajlvMklBRFVMNzFzYnF3RF9obXY2OGFVYld3SXpfSjFVeWxNUnhGVXVjY2tpZnBKQlY4ZU45Qy12dzZxR3FxS0RJT0pFR2VNVHdta2NSWndZVjAwRy1iaGpzSlFB?oc=5)** (점수 17, 신뢰도 54%) — 레이저, 핫스왑 지원 65% 미니 게이밍 키보드 ‘Razer Reclusa X Mini 65%’ 출시 - koreasprint.com
+- **[Arc](https://www.producthunt.com/products/arc-ai-screen-assistant)** (점수 17, 신뢰도 54%) — Your mobile AI assistant on any screenDiscussion
+- **[Garmin](https://news.google.com/rss/articles/CBMibkFVX3lxTE9rdzcxM3dPejZSZGlTQ2QwVW5qUnNxMTd5VmQ2R0ZaRWZNTGdISERqajdpUVlWWUlkRVFNOXdZNks3YnUwTnE1YzE2RVEzbGFoWVpMOG9CaWQ4bFY2N29WM1paOEJjU1BkYWNEdHRn?oc=5)** (점수 17, 신뢰도 46%) — Garmin, 간편결제 서비스 ‘가민 페이’ 국내 공식 출시… 티머니 지원으로 일상 결제 편의 확대 - 캐어유 뉴스
+- **[GW2790QP'](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvZFpOOXlfVzRVRlU2VkpXeTlTbnJta0Y3QnNOc0Zpd3F6MU5zYXdkdzg5OExZZG00c0ZqNVR2cXVVRHh2b0tiUExqT1lFbFJPZnRGVnZ0OWl6UkkxVk5DcEk2eXppbExv?oc=5)** (점수 17, 신뢰도 46%) — 벤큐, 시력 보호 전용 모니터 'GW2790QP' 국내 공식 출시 - PNN
+- **[MUANE](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BcV8yZ2lpVGNjQ0RPMFpuV19UeWs0NkhLSmpuZ0pTSkRjUmtsMDIyOTBxbnFxeVYtRDF3M1UzRU1rT3ZDSE9zSFdn?oc=5)** (점수 17, 신뢰도 46%) — MUANE, 한국 공식 온라인몰 론칭…뉴욕 오프듀티 감성 담은 ‘퓨어핏 스튜디오 백’ 출시 - 얼리어답터뉴스
+- **[Xiaomi](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsbnBCR3A1VjFaeHhZMmtKeEdQMDJJUDBLNmVQZ0dkZkhVWmZKOEpZZXBxaWJIbElLaUFPTy1PX2loeS1zejRmOFJwN3JyazlJLUhCUGVGeDhtVEpqVW9BTFZ0d2U?oc=5)** (점수 17, 신뢰도 46%) — 샤오미코리아, ‘Xiaomi 18 Pro Max’ 국내 출시 - 서울경제TV
+- **[Speaker](https://news.google.com/rss/articles/CBMiTkFVX3lxTE95NG9BdGNRZERIZGNtQlhOdkF5YXdva3V3aFQtMFJaNnV3a1NoNDUtRG5idUZ3Wnl0STZFMlM3Vjl6Y0NZTEduOFJtMHNodw?oc=5)** (점수 17, 신뢰도 46%) — CMF, 첫 포터블 스피커 시리즈 'Speaker M' 국내 출시 - 전자신문
+- **[CB500](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KWDdqRk9mR3VLb1dURzBDZFRya1dQRDZMb1p6aGlTc3hwQ3Npd251UWhTa19XYWZud1BPZndQam1OTW5mNlJhZW56dnlPWVM5Tm1teTZoS3lEdU56OVVibURIUQ?oc=5)** (점수 17, 신뢰도 46%) — 혼다코리아, 차세대 미들급 'CB500 SUPER FOUR·CBR500R FOUR' 국내 출시 임박 - 한국이륜차신문
