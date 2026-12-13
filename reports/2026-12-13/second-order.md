@@ -16,3 +16,11 @@
 ### 거시경제: rate_hike — Macro
 
 - 채권 수익률 상승·예금 금리 경쟁
+
+### 거시경제: cpi_low — Macro
+
+- 소비재 마진 개선
+
+### 거시경제: gdp_growth — Macro
+
+- 경기 민감 산업 수요 증가

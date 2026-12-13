@@ -16,7 +16,7 @@
 > Hugging Face's CEO pledged to keep fighting for open source AI after Huang's exit, raising questions about Nvidia's $12.9 billion acquisition.
 
 - **투자/성장**: 2026-11-13 · 확인 필요 · 129억 달러 · 확정
-- **점수 변화**: 51 → 52 (+1)
+- **점수 변화**: 52 → 52
 
 **근거**
 

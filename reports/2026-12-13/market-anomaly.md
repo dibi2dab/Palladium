@@ -8,7 +8,7 @@
 
 ## 팔라듐 (Palladium) (PA=F)
 
-- PA=F: **898.8** (2026-12-11) · 전일 900.7 (-0.21%)
+- PA=F: **909.4** (2026-12-11) · 전일 900.7 (+0.97%)
 
 **감지된 이상**
 
@@ -27,7 +27,7 @@
 
 ## 은 (Silver) (SI=F)
 
-- SI=F: **43.29** (2026-12-11) · 전일 43.9 (-1.39%)
+- SI=F: **43.68** (2026-12-11) · 전일 43.9 (-0.50%)
 
 **감지된 이상**
 
@@ -46,7 +46,7 @@
 
 ## 구리 (Copper) (HG=F)
 
-- HG=F: **5.39** (2026-12-11) · 전일 5.47 (-1.46%)
+- HG=F: **5.46** (2026-12-11) · 전일 5.47 (-0.18%)
 
 **감지된 이상**
 
@@ -65,7 +65,7 @@
 
 ## 백금 (Platinum) (PL=F)
 
-- PL=F: **1288.2** (2026-12-11) · 전일 1303.2 (-1.15%)
+- PL=F: **1287.7** (2026-12-11) · 전일 1303.2 (-1.19%)
 
 **감지된 이상**
 
@@ -127,13 +127,13 @@
 - **[authID Inc. (AUID)](https://www.sec.gov/Archives/edgar/data/0000001534154/000121390026127845/ea031488201ex3-1.htm)** — Material agreement entered into \| Unregistered equity sale \| 8-K item 3.03 CERTIFICATE OF DESIGNATIONS OF PREFERENCES, RIGHTS AND LIMITATI
 - **[AIR INDUSTRIES GROUP (AIRI)](https://www.sec.gov/Archives/edgar/data/0000001009891/000121390026118047/ea0311564-8k_airindus.htm)** — Material agreement entered into \| 8-K item 9.01 CURRENT REPORT [8-K] 2026-11-10
 - **[Iron Horse Acquisition II Corp. (IRHO)](https://www.sec.gov/Archives/edgar/data/0000002051985/000121390026118137/ea031174701ex99-1.htm)** — Regulation FD disclosure \| 8-K item 9.01 PRESS RELEASE, DATED NOVEMBER 10, 2026 [8-K] 2026-11-10
-- **[Applied Aerospace & Defense, Inc. (AADX)](https://www.sec.gov/Archives/edgar/data/0000002118195/000162828026073095/appliedearningsrelease3q26.htm)** — Operating results/financials released \| 8-K item 9.01 EX-99.1 - EARNINGS RELEASE - FY26 Q3 [8-K] 2026-11-12
 - **[Jackson Acquisition Co II (JACS)](https://www.sec.gov/Archives/edgar/data/0000002039058/000121390026124167/ea031343501ex10-1.htm)** — Material agreement entered into \| 8-K item 5.03 \| 8-K item 5.07 AMENDED AND RESTATED INVESTMENT MANAGEMENT TRUST AGREEMENT, DATED AS OF NO
+- **[Applied Aerospace & Defense, Inc. (AADX)](https://www.sec.gov/Archives/edgar/data/0000002118195/000162828026073095/appliedearningsrelease3q26.htm)** — Operating results/financials released \| 8-K item 9.01 EX-99.1 - EARNINGS RELEASE - FY26 Q3 [8-K] 2026-11-12
 - **[LiveOne, Inc. (LVO)](https://www.sec.gov/Archives/edgar/data/0000001491419/000121390026118490/ea031201101ex99-2.htm)** — Operating results/financials released \| Regulation FD disclosure \| 8-K item 9.01 PRESS RELEASE, DATED NOVEMBER 11, 2026 [8-K] 2026-11-12
 - **[PEDEVCO CORP (PED)](https://www.sec.gov/Archives/edgar/data/0000001141197/000165495426009781/ped_ex991.htm)** — Operating results/financials released \| 8-K item 9.01 PRESS RELEASE [8-K] 2026-11-13
 - **[Breeze Acquisition Corp. II (BREZ)](https://www.sec.gov/Archives/edgar/data/0000002095443/000121390026125564/ea031417501ex99-1.htm)** — 8-K item 3.01 \| 8-K item 9.01 PRESS RELEASE OF BREEZE ACQUISITION CORP. II, DATED DECEMBER 1, 2026 [8-K] 2026-12-01
 - **[Centurion Acquisition Corp. (ALF)](https://www.sec.gov/Archives/edgar/data/0000002010930/000121390026125518/ea031401401ex99-1.htm)** — 8-K item 3.01 \| Regulation FD disclosure \| 8-K item 9.01 PRESS RELEASE, DATED DECEMBER 1, 2026 [8-K] 2026-12-01
-- **[Silicon Valley Acquisition Corp. (SVAQ)](https://www.sec.gov/Archives/edgar/data/0000002085659/000121390026101156/ea030587601ex10-8.htm)** — Material agreement entered into \| 8-K item 2.03 \| Unregistered equity sale AMENDMENT NO. 1 TO THE LETTER AGREEMENT, DATED SEPTEMBER 17, 20
+- **[Burtech Acquisition Corp II (BRKH)](https://www.sec.gov/Archives/edgar/data/0000002098707/000121390026128442/ea031464201ex99-1.htm)** — Material agreement entered into \| Unregistered equity sale \| Regulation FD disclosure CORRECTED JOINT PRESS RELEASE, DATED DECEMBER 10, 20
 
 ## 소스 상태
 

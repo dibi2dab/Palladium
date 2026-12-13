@@ -42,7 +42,7 @@
 > Computer use CLI for AI agents
 - 분야: AI/ML
 
-### 9. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — 오늘 +3,607 stars · 총 85,967 stars · 6,003 forks · JavaScript
+### 9. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — 오늘 +3,607 stars · 총 86,712 stars · 6,284 forks · JavaScript
 
 > A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - 분야: Security
