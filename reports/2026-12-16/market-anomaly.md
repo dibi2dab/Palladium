@@ -8,7 +8,7 @@
 
 ## 팔라듐 (Palladium) (PA=F)
 
-- PA=F: **897.5** (2026-12-15) · 전일 870.3 (+3.13%)
+- PA=F: **873.5** (2026-12-16) · 전일 886.6 (-1.48%)
 
 **감지된 이상**
 
@@ -27,7 +27,7 @@
 
 ## 은 (Silver) (SI=F)
 
-- SI=F: **43.4** (2026-12-15) · 전일 41.73 (+4.00%)
+- SI=F: **42.24** (2026-12-16) · 전일 42.94 (-1.63%)
 
 **감지된 이상**
 
@@ -46,7 +46,7 @@
 
 ## 구리 (Copper) (HG=F)
 
-- HG=F: **5.34** (2026-12-15) · 전일 5.24 (+1.91%)
+- HG=F: **5.33** (2026-12-16) · 전일 5.24 (+1.72%)
 
 **감지된 이상**
 
@@ -65,11 +65,10 @@
 
 ## 백금 (Platinum) (PL=F)
 
-- PL=F: **1300.8** (2026-12-15) · 전일 1264.7 (+2.85%)
+- PL=F: **1274.9** (2026-12-16) · 전일 1305.6 (-2.35%)
 
 **감지된 이상**
 
-- **급등 가속** `PRICE_ACCELERATION_UP` +1.60% — 백금 (Platinum) 가격 1455.3 (2026-11-04) vs 이전 1432.4 (2026-11-03) — +1.60%
 - **급락** `PRICE_ANOMALY_DOWN` -1.95% — 백금 (Platinum) 가격 1488.5 (2026-11-13) vs 이전 1518.1 (2026-11-12) — -1.95%
 - **급락 가속** `PRICE_ACCELERATION_DOWN` -3.88% — 백금 (Platinum) 가격 1370.9 (2026-11-18) vs 이전 1426.2 (2026-11-17) — -3.88%
 - **급락** `PRICE_ANOMALY_DOWN` -3.15% — 백금 (Platinum) 가격 1305.2 (2026-11-20) vs 이전 1347.6 (2026-11-19) — -3.15%
@@ -81,14 +80,14 @@
 - **급락 가속** `PRICE_ACCELERATION_DOWN` -2.26% — 백금 (Platinum) 가격 1325 (2026-12-10) vs 이전 1355.6 (2026-12-09) — -2.26%
 - **급락 가속** `PRICE_ACCELERATION_DOWN` -2.12% — 백금 (Platinum) 가격 1275.6 (2026-12-11) vs 이전 1303.2 (2026-12-10) — -2.12%
 - **급등 가속** `PRICE_ACCELERATION_UP` +2.85% — 백금 (Platinum) 가격 1300.8 (2026-12-15) vs 이전 1264.7 (2026-12-14) — +2.85%
+- **급락 가속** `PRICE_ACCELERATION_DOWN` -2.35% — 백금 (Platinum) 가격 1274.9 (2026-12-16) vs 이전 1305.6 (2026-12-15) — -2.35%
 
 ## 금 (Gold) (GC=F)
 
-- GC=F: **3741.4** (2026-12-15) · 전일 3689.6 (+1.40%)
+- GC=F: **3676.1** (2026-12-16) · 전일 3738.1 (-1.66%)
 
 **감지된 이상**
 
-- **급락** `PRICE_ANOMALY_DOWN` -2.60% — 금 (Gold) 가격 4208.7 (2026-09-28) vs 이전 4321.2 (2026-09-25) — -2.60%
 - **급등** `PRICE_ANOMALY_UP` +1.50% — 금 (Gold) 가격 4219.4 (2026-10-09) vs 이전 4157 (2026-10-08) — +1.50%
 - **급락** `PRICE_ANOMALY_DOWN` -3.29% — 금 (Gold) 가격 3898.9 (2026-10-30) vs 이전 4031.4 (2026-10-29) — -3.29%
 - **급등** `PRICE_ANOMALY_UP` +2.31% — 금 (Gold) 가격 4031.3 (2026-11-04) vs 이전 3940.4 (2026-11-03) — +2.31%
@@ -100,10 +99,11 @@
 - **급등** `PRICE_ANOMALY_UP` +4.85% — 금 (Gold) 가격 3707.2 (2026-11-27) vs 이전 3535.8 (2026-11-25) — +4.85%
 - **급등** `PRICE_ANOMALY_UP` +1.61% — 금 (Gold) 가격 3686.1 (2026-12-02) vs 이전 3627.7 (2026-12-01) — +1.61%
 - **급등** `PRICE_ANOMALY_UP` +2.00% — 금 (Gold) 가격 3753.2 (2026-12-04) vs 이전 3679.5 (2026-12-02) — +2.00%
+- **급락** `PRICE_ANOMALY_DOWN` -1.66% — 금 (Gold) 가격 3676.1 (2026-12-16) vs 이전 3738.1 (2026-12-15) — -1.66%
 
 ## 서부텍사스산 원유 (WTI) (CL=F)
 
-- CL=F: **76.13** (2026-12-15) · 전일 77.52 (-1.79%)
+- CL=F: **77.15** (2026-12-16) · 전일 76.08 (+1.41%)
 
 **감지된 이상**
 
@@ -125,15 +125,15 @@
 > SEC EDGAR 공시(SEC) 기반 실측 이벤트 — 신문 헤드라인이 아닌 공식 공시에 근거합니다.
 
 - **[authID Inc. (AUID)](https://www.sec.gov/Archives/edgar/data/0000001534154/000121390026127845/ea031488201ex3-1.htm)** — Material agreement entered into \| Unregistered equity sale \| 8-K item 3.03 CERTIFICATE OF DESIGNATIONS OF PREFERENCES, RIGHTS AND LIMITATI
-- **[AIR INDUSTRIES GROUP (AIRI)](https://www.sec.gov/Archives/edgar/data/0000001009891/000121390026118047/ea0311564-8k_airindus.htm)** — Material agreement entered into \| 8-K item 9.01 CURRENT REPORT [8-K] 2026-11-10
-- **[Iron Horse Acquisition II Corp. (IRHO)](https://www.sec.gov/Archives/edgar/data/0000002051985/000121390026118137/ea031174701ex99-1.htm)** — Regulation FD disclosure \| 8-K item 9.01 PRESS RELEASE, DATED NOVEMBER 10, 2026 [8-K] 2026-11-10
-- **[Jackson Acquisition Co II (JACS)](https://www.sec.gov/Archives/edgar/data/0000002039058/000121390026124167/ea031343501ex10-1.htm)** — Material agreement entered into \| 8-K item 5.03 \| 8-K item 5.07 AMENDED AND RESTATED INVESTMENT MANAGEMENT TRUST AGREEMENT, DATED AS OF NO
 - **[Breeze Acquisition Corp. II (BREZ)](https://www.sec.gov/Archives/edgar/data/0000002095443/000121390026125564/ea031417501ex99-1.htm)** — 8-K item 3.01 \| 8-K item 9.01 PRESS RELEASE OF BREEZE ACQUISITION CORP. II, DATED DECEMBER 1, 2026 [8-K] 2026-12-01
 - **[Centurion Acquisition Corp. (ALF)](https://www.sec.gov/Archives/edgar/data/0000002010930/000121390026125518/ea031401401ex99-1.htm)** — 8-K item 3.01 \| Regulation FD disclosure \| 8-K item 9.01 PRESS RELEASE, DATED DECEMBER 1, 2026 [8-K] 2026-12-01
 - **[Burtech Acquisition Corp II (BRKH)](https://www.sec.gov/Archives/edgar/data/0000002098707/000121390026128442/ea031464201ex99-1.htm)** — Material agreement entered into \| Unregistered equity sale \| Regulation FD disclosure CORRECTED JOINT PRESS RELEASE, DATED DECEMBER 10, 20
-- **[Applied Aerospace & Defense, Inc. (AADX)](https://www.sec.gov/Archives/edgar/data/0000002118195/000162828026073095/appliedearningsrelease3q26.htm)** — Operating results/financials released \| 8-K item 9.01 EX-99.1 - EARNINGS RELEASE - FY26 Q3 [8-K] 2026-11-12
+- **[AIR INDUSTRIES GROUP (AIRI)](https://www.sec.gov/Archives/edgar/data/0000001009891/000121390026118047/ea0311564-8k_airindus.htm)** — Material agreement entered into \| 8-K item 9.01 CURRENT REPORT [8-K] 2026-11-10
+- **[Jackson Acquisition Co II (JACS)](https://www.sec.gov/Archives/edgar/data/0000002039058/000121390026124167/ea031343501ex10-1.htm)** — Material agreement entered into \| 8-K item 5.03 \| 8-K item 5.07 AMENDED AND RESTATED INVESTMENT MANAGEMENT TRUST AGREEMENT, DATED AS OF NO
+- **[Iron Horse Acquisition II Corp. (IRHO)](https://www.sec.gov/Archives/edgar/data/0000002051985/000121390026118137/ea031174701ex99-1.htm)** — Regulation FD disclosure \| 8-K item 9.01 PRESS RELEASE, DATED NOVEMBER 10, 2026 [8-K] 2026-11-10
 - **[PEDEVCO CORP (PED)](https://www.sec.gov/Archives/edgar/data/0000001141197/000165495426009781/ped_ex991.htm)** — Operating results/financials released \| 8-K item 9.01 PRESS RELEASE [8-K] 2026-11-13
 - **[Silicon Valley Acquisition Corp. (SVAQ)](https://www.sec.gov/Archives/edgar/data/0000002085659/000121390026101156/ea030587601ex10-8.htm)** — Material agreement entered into \| 8-K item 2.03 \| Unregistered equity sale AMENDMENT NO. 1 TO THE LETTER AGREEMENT, DATED SEPTEMBER 17, 20
+- **[Jasper Therapeutics, Inc. (JSPR)](https://www.sec.gov/Archives/edgar/data/0000001788028/000121390026105924/ea030686001ex99-2.htm)** — 8-K item 9.01 UNAUDITED FINANCIAL STATEMENTS OF KIRA PHARMACEUTICALS AS OF JUNE 30, 2026 AND FOR THE SIX MONTHS ENDED JUNE 30, 2026 AND 2025
 
 ## 소스 상태
 

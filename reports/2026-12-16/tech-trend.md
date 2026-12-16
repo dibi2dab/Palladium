@@ -47,7 +47,7 @@
 > A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - 분야: Security
 
-### 10. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) — 오늘 +3,388 stars · 총 17,221 stars · 2,012 forks · TypeScript
+### 10. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) — 오늘 +3,388 stars · 총 18,306 stars · 2,152 forks · TypeScript
 
 > 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, re
 - 분야: Developer Tools

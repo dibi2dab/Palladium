@@ -2,7 +2,7 @@
 
 ## 최우선 투자 기회
 
-### Andreessen Horowitz (a16z) leads AI agent startup Linq’s $90 mn Series B at $1 bn valuation - Beinsure — 78점 · ATTENTION · INVEST · 신뢰도 67%
+### Andreessen Horowitz (a16z) leads AI agent startup Linq’s $90 mn Series B at $1 bn valuation - Beinsure — 77점 · ATTENTION · INVEST · 신뢰도 67%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -17,7 +17,7 @@
 
 - **투자/성장**: 2026-11-28 · 시리즈 B · 9,000만 달러 · 확정 · 2026-11-29 · 시리즈 B · 9,000만 달러 · 확정
 - **주요 투자자**: a16z, andreessen horowitz
-- **점수 변화**: 76 → 78 (+2)
+- **점수 변화**: 78 → 77 (-1)
 
 **근거**
 
@@ -53,7 +53,7 @@
 
 ---
 
-### Jeff Dean’s Discovery Loop Raises $1.2 Billion Seed Round Led by Radical Ventures and Khosla Ventures - HedgeCo.Net — 76점 · ATTENTION · INVEST · 신뢰도 59%
+### Jeff Dean’s Discovery Loop Raises $1.2 Billion Seed Round Led by Radical Ventures and Khosla Ventures - HedgeCo.Net — 75점 · ATTENTION · INVEST · 신뢰도 59%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -68,7 +68,7 @@
 
 - **투자/성장**: 2026-12-04 · 시드(Seed) · 12억 달러 · 확정 · 2026-12-05 · 시드(Seed) · 12억 달러 · 확정
 - **주요 투자자**: khosla ventures
-- **점수 변화**: 74 → 76 (+2)
+- **점수 변화**: 76 → 75 (-1)
 
 **근거**
 
@@ -104,7 +104,7 @@
 
 ---
 
-### Kepler Raises $430M Series D and Reaches Unicorn Status to Scale Real-Time Space Infrastructure - Techstars — 75점 · ATTENTION · INVEST · 신뢰도 63%
+### AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise — 75점 · ATTENTION · INVEST · 신뢰도 67%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -112,14 +112,66 @@
 - 판정: ATTENTION
 - 기회 유형: INVEST (투자)
 - 근거 품질: MEDIUM(보도·커뮤니티 수준)
-- 궤적: STABLE(안정) · 생애주기: EMERGING(급부상)
-- 신규/재확인: 신규
+- 궤적: GROWING(상승) · 생애주기: BREAKOUT(돌파)
+- 신규/재확인: 재확인
+
+> Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partne
+
+- **투자/성장**: 2026-12-12 · 성장 후기 · 약 37.5억 달러 · 확정 · 2026-12-13 · 성장 후기 · 약 37.5억 달러 · 확정
+- **주요 투자자**: bessemer venture, general catalyst
+- **점수 변화**: 72 → 75 (+3)
+
+**근거**
+
+- 복수의 투자 유치 신호
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 다수의 확정 투자 기록
+- 주요 투자자 참여 (Bessemer venture, General catalyst)
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 3종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+성장 후기 단계에서 약 37.5억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+
+**기사 / 출처**
+
+- **AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise** — 투자 유치 (2026-12-12)
+  - Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partne
+  - TechCrunch · 2026-12-12 · [원문 기사 보기 →](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
+- **AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise** — 투자 유치 (2026-12-13)
+  - Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partne
+  - TechCrunch · 2026-12-13 · [원문 기사 보기 →](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
+
+---
+
+### Kepler Raises $430M Series D and Reaches Unicorn Status to Scale Real-Time Space Infrastructure - Techstars — 74점 · ATTENTION · INVEST · 신뢰도 63%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 성장 후기
+- 판정: ATTENTION
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: STABLE(안정) · 생애주기: BREAKOUT(돌파)
+- 신규/재확인: 재확인
 
 > Kepler Raises $430M Series D and Reaches Unicorn Status to Scale Real-Time Space Infrastructure - Techstars
 
 - **투자/성장**: 2026-12-16 · 성장 후기 · 약 4.3억 달러 · 확정
 - **주요 투자자**: techstars
 - **액셀러레이터**: techstars
+- **점수 변화**: 75 → 74 (-1)
 
 **근거**
 
@@ -152,37 +204,37 @@
 
 ---
 
-### AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise — 72점 · ATTENTION · INVEST · 신뢰도 67%
+### As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund — 72점 · ATTENTION · INVEST · 신뢰도 67%
 
 - 종류: 스타트업
-- 이벤트: 투자 유치
-- 단계: 성장 후기
+- 이벤트: 투자 유치, 상장(IPO)
+- 단계: 상장
 - 판정: ATTENTION
 - 기회 유형: INVEST (투자)
 - 근거 품질: MEDIUM(보도·커뮤니티 수준)
-- 궤적: GROWING(상승) · 생애주기: BREAKOUT(돌파)
+- 궤적: STABLE(안정) · 생애주기: EMERGING(급부상)
 - 신규/재확인: 재확인
 
-> Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partne
+> The fund will value Stripe at $159 billion.
 
-- **투자/성장**: 2026-12-12 · 성장 후기 · 약 37.5억 달러 · 확정 · 2026-12-13 · 성장 후기 · 약 37.5억 달러 · 확정
-- **주요 투자자**: bessemer venture, general catalyst
-- **점수 변화**: 70 → 72 (+2)
+- **투자/성장**: 2026-12-16 · 상장 · 1,590억 달러 · 확정
+- **주요 투자자**: sequoia
+- **점수 변화**: 68 → 72 (+4)
 
 **근거**
 
 - 복수의 투자 유치 신호
 - 초대형 투자 유치 (5억 달러 이상 추정)
-- 다수의 확정 투자 기록
-- 주요 투자자 참여 (Bessemer venture, General catalyst)
+- 투자 유치 신호
+- 주요 투자자 참여 (Sequoia)
 - 언론 언급
 - 투자 규모 증가 추세
 - 확인된 성장 신호: 3종
-- 관련 거시경제 역풍 (해당 산업 관련)
+- 관련 거시경제 순풍 확인
 
 **왜 주목?**
 
-성장 후기 단계에서 약 37.5억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+상장 단계에서 1,590억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
 
 **투자 관점**
 
@@ -194,19 +246,19 @@
 
 **기사 / 출처**
 
-- **AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise** — 투자 유치 (2026-12-12)
-  - Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partne
-  - TechCrunch · 2026-12-12 · [원문 기사 보기 →](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
-- **AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise** — 투자 유치 (2026-12-13)
-  - Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partne
-  - TechCrunch · 2026-12-13 · [원문 기사 보기 →](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
+- **As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund** — 투자 유치 (2026-12-16)
+  - The fund will value Stripe at $159 billion.
+  - TechCrunch · 2026-12-16 · [원문 기사 보기 →](https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
+- **As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund** — 상장(IPO) (2026-12-16)
+  - The fund will value Stripe at $159 billion.
+  - TechCrunch · 2026-12-16 · [원문 기사 보기 →](https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
 
 ---
 
 
 ## 글로벌 스타트업 & 벤처
 
-### Corma $1B Valuation: $125M Series A Led by NEA - shattered.io — 68점 · WATCH · INVEST · 신뢰도 59%
+### Corma $1B Valuation: $125M Series A Led by NEA - shattered.io — 67점 · WATCH · INVEST · 신뢰도 59%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -221,7 +273,7 @@
 
 - **투자/성장**: 2026-11-17 · 시리즈 A · 10억 달러 · 확정
 - **주요 투자자**: nea
-- **점수 변화**: 66 → 68 (+2)
+- **점수 변화**: 68 → 67 (-1)
 
 **근거**
 
@@ -253,7 +305,7 @@
 
 ---
 
-### Cybersecurity AI startup Corma reaches $1B valuation in about 3 months — 68점 · WATCH · INVEST · 신뢰도 67%
+### Cybersecurity AI startup Corma reaches $1B valuation in about 3 months — 67점 · WATCH · INVEST · 신뢰도 67%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -268,7 +320,7 @@
 
 - **투자/성장**: 2026-11-17 · 시리즈 A · 10억 달러 · 확정
 - **주요 투자자**: nea
-- **점수 변화**: 66 → 68 (+2)
+- **점수 변화**: 68 → 67 (-1)
 
 **근거**
 
@@ -300,7 +352,7 @@
 
 ---
 
-### Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations - TradingView — 68점 · WATCH · INVEST · 신뢰도 59%
+### Physical AI startup Humyn Labs raises $47 million in Series A funding to expand global operations - TradingView — 67점 · WATCH · INVEST · 신뢰도 59%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -315,7 +367,7 @@
 
 - **투자/성장**: 2026-11-19 · 시리즈 A · 4,700만 달러 · 확정 · 2026-11-20 · 시리즈 A · 4,700만 달러 · 확정
 - **주요 투자자**: gv
-- **점수 변화**: 66 → 68 (+2)
+- **점수 변화**: 68 → 67 (-1)
 
 **근거**
 
@@ -351,7 +403,7 @@
 
 ---
 
-### Stoke Space’s latest funding round nears $1.13B, SEC filing shows - GeekWire — 68점 · WATCH · INVEST · 신뢰도 59%
+### Stoke Space’s latest funding round nears $1.13B, SEC filing shows - GeekWire — 67점 · WATCH · INVEST · 신뢰도 59%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -366,7 +418,7 @@
 
 - **투자/성장**: 2026-12-03 · 상장 · 약 11.3억 달러 · 확정
 - **주요 투자자**: nea
-- **점수 변화**: 66 → 68 (+2)
+- **점수 변화**: 68 → 67 (-1)
 
 **근거**
 
@@ -398,7 +450,7 @@
 
 ---
 
-### AI startup with Cincinnati ties lands $60M Series B, led by Anthropic-backer Lightspeed Venture Partners - The Business Journals — 68점 · WATCH · INVEST · 신뢰도 59%
+### AI startup with Cincinnati ties lands $60M Series B, led by Anthropic-backer Lightspeed Venture Partners - The Business Journals — 67점 · WATCH · INVEST · 신뢰도 59%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -413,7 +465,7 @@
 
 - **투자/성장**: 2026-12-04 · 시리즈 B · 6,000만 달러 · 확정 · 2026-12-05 · 시리즈 B · 6,000만 달러 · 확정
 - **주요 투자자**: lightspeed venture, lightspeed
-- **점수 변화**: 66 → 68 (+2)
+- **점수 변화**: 68 → 67 (-1)
 
 **근거**
 
@@ -449,7 +501,7 @@
 
 ---
 
-### Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE — 68점 · WATCH · INVEST · 신뢰도 59%
+### Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research - SiliconANGLE — 67점 · WATCH · INVEST · 신뢰도 59%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치, 연구 발표
@@ -464,7 +516,7 @@
 
 - **투자/성장**: 2026-12-04 · 시드(Seed) · 12억 달러 · 확정
 - **주요 투자자**: accel
-- **점수 변화**: 66 → 68 (+2)
+- **점수 변화**: 68 → 67 (-1)
 
 **근거**
 
@@ -499,7 +551,7 @@
 
 ---
 
-### Covenant: Cruise missile startup raises $500 million in Series C funding round - Table.Briefings — 68점 · WATCH · INVEST · 신뢰도 62%
+### Covenant: Cruise missile startup raises $500 million in Series C funding round - Table.Briefings — 67점 · WATCH · INVEST · 신뢰도 62%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -513,7 +565,7 @@
 > Covenant: Cruise missile startup raises $500 million in Series C funding round - Table.Briefings
 
 - **투자/성장**: 2026-12-07 · 시리즈 C · 5억 달러 · 확정
-- **점수 변화**: 66 → 68 (+2)
+- **점수 변화**: 68 → 67 (-1)
 
 **근거**
 
@@ -546,7 +598,70 @@
 
 ---
 
-### AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z — 68점 · WATCH · WATCH · 신뢰도 67%
+### A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem — 67점 · WATCH · INVEST · 신뢰도 75%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 확인 필요
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: STABLE(안정) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.
+
+- **투자/성장**: 2026-12-13 · 확인 필요 · 3,500만 달러 · 확정 · 2026-12-15 · 확인 필요 · 3,500만 달러 · 확정 · 2026-12-16 · 확인 필요 · 3,500만 달러 · 확정
+- **주요 투자자**: a16z
+- **점수 변화**: 64 → 67 (+3)
+
+**근거**
+
+- 상당 규모 투자 유치 (2,500만 달러 이상)
+- 다수의 확정 투자 기록
+- 주요 투자자 참여 (A16z)
+- 언론 보도 증가
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+- 교차 출처 확인: 2곳
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+단계에서 3,500만 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다.
+
+**기사 / 출처**
+
+- **A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem** — 투자 유치 (2026-12-09)
+  - Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.
+  - TechCrunch · 2026-12-09 · [원문 기사 보기 →](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)
+- **A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem** — 투자 유치 (2026-12-11)
+  - Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.
+  - TechCrunch · 2026-12-11 · [원문 기사 보기 →](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)
+- **A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem** — 투자 유치 (2026-12-12)
+  - Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.
+  - TechCrunch · 2026-12-12 · [원문 기사 보기 →](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)
+- **A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem** — 투자 유치 (2026-12-13)
+  - Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.
+  - TechCrunch · 2026-12-13 · [원문 기사 보기 →](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)
+- **A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem** — 투자 유치 (2026-12-15)
+  - Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.
+  - TechCrunch · 2026-12-15 · [원문 기사 보기 →](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)
+- **A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem** — 투자 유치 (2026-12-16)
+  - Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.
+  - TechCrunch · 2026-12-16 · [원문 기사 보기 →](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)
+
+---
+
+### AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z — 67점 · WATCH · WATCH · 신뢰도 67%
 
 - 종류: 기타
 - 이벤트: 투자 유치
@@ -561,7 +676,7 @@
 
 - **투자/성장**: 2026-12-11 · 시리즈 B · 15억 달러 · 확정
 - **주요 투자자**: a16z, sequoia, nea
-- **점수 변화**: 66 → 68 (+2)
+- **점수 변화**: 68 → 67 (-1)
 
 **근거**
 
@@ -593,56 +708,7 @@
 
 ---
 
-### As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund — 68점 · WATCH · INVEST · 신뢰도 67%
-
-- 종류: 스타트업
-- 이벤트: 투자 유치, 상장(IPO)
-- 단계: 상장
-- 판정: WATCH
-- 기회 유형: INVEST (투자)
-- 근거 품질: MEDIUM(보도·커뮤니티 수준)
-- 궤적: STABLE(안정) · 생애주기: WATCH(관찰)
-- 신규/재확인: 신규
-
-> The fund will value Stripe at $159 billion.
-
-- **투자/성장**: 2026-12-16 · 상장 · 1,590억 달러 · 확정
-- **주요 투자자**: sequoia
-
-**근거**
-
-- 초대형 투자 유치 (5억 달러 이상 추정)
-- 투자 유치 신호
-- 주요 투자자 참여 (Sequoia)
-- 언론 언급
-- 투자 규모 증가 추세
-- 확인된 성장 신호: 3종
-- 관련 거시경제 순풍 확인
-
-**왜 주목?**
-
-상장 단계에서 1,590억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
-
-**투자 관점**
-
-투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
-
-**주의할 점**
-
-현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
-
-**기사 / 출처**
-
-- **As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund** — 투자 유치 (2026-12-16)
-  - The fund will value Stripe at $159 billion.
-  - TechCrunch · 2026-12-16 · [원문 기사 보기 →](https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
-- **As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund** — 상장(IPO) (2026-12-16)
-  - The fund will value Stripe at $159 billion.
-  - TechCrunch · 2026-12-16 · [원문 기사 보기 →](https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
-
----
-
-### World Mechanics Launches With $30M Pre-Seed Round Led by a16z to Advance Physical AI Interpretability - citybiz — 67점 · WATCH · INVEST · 신뢰도 59%
+### World Mechanics Launches With $30M Pre-Seed Round Led by a16z to Advance Physical AI Interpretability - citybiz — 66점 · WATCH · INVEST · 신뢰도 59%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치, 제품 출시
@@ -650,14 +716,14 @@
 - 판정: WATCH
 - 기회 유형: INVEST (투자)
 - 근거 품질: MEDIUM(보도·커뮤니티 수준)
-- 궤적: STABLE(안정) · 생애주기: WATCH(관찰)
+- 궤적: GROWING(상승) · 생애주기: WATCH(관찰)
 - 신규/재확인: 재확인
 
 > World Mechanics Launches With $30M Pre-Seed Round Led by a16z to Advance Physical AI Interpretability - citybiz
 
 - **투자/성장**: 2026-12-12 · 시드 전 단계(Pre-Seed) · 3,000만 달러 · 확정
 - **주요 투자자**: a16z
-- **점수 변화**: 65 → 67 (+2)
+- **점수 변화**: 67 → 66 (-1)
 - **교차 신호**: 투자 유치, 제품 출시 (CONVERGENCE)
 
 **근거**
@@ -694,7 +760,7 @@
 
 ---
 
-### Science Corporation’s brain tech is worth $3.5 billion after new funding — 66점 · WATCH · INVEST · 신뢰도 54%
+### Science Corporation’s brain tech is worth $3.5 billion after new funding — 65점 · WATCH · INVEST · 신뢰도 54%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -708,7 +774,7 @@
 > Science Corp. raised a $400 million Series D to scale up its anti-blindness business.
 
 - **투자/성장**: 2026-11-27 · 성장 후기 · 35억 달러 · 확정 · 2026-11-28 · 성장 후기 · 35억 달러 · 확정 · 2026-11-29 · 성장 후기 · 35억 달러 · 확정
-- **점수 변화**: 64 → 66 (+2)
+- **점수 변화**: 66 → 65 (-1)
 
 **근거**
 
@@ -755,37 +821,36 @@
 
 ---
 
-### Vuun raises $525K pre-seed round led by 500 Global - LatamList — 65점 · WATCH · INVEST · 신뢰도 63%
+### Agile Robots raises $500 million led by SoftBank at $8.5 billion valuation - jawlah.co — 64점 · WATCH · INVEST · 신뢰도 59%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
-- 단계: 시드 전 단계(Pre-Seed)
+- 단계: 확인 필요
 - 판정: WATCH
 - 기회 유형: INVEST (투자)
 - 근거 품질: MEDIUM(보도·커뮤니티 수준)
 - 궤적: STABLE(안정) · 생애주기: WATCH(관찰)
 - 신규/재확인: 재확인
 
-> Vuun raises $525K pre-seed round led by 500 Global - LatamList
+> Agile Robots raises $500 million led by SoftBank at $8.5 billion valuation - jawlah.co
 
-- **투자/성장**: 2026-11-18 · 시드 전 단계(Pre-Seed) · 53만 달러 · 확정
-- **주요 투자자**: 500 global
-- **액셀러레이터**: 500 global
-- **점수 변화**: 63 → 65 (+2)
+- **투자/성장**: 2026-11-16 · 확인 필요 · 5억 달러 · 확정
+- **주요 투자자**: softbank
+- **점수 변화**: 61 → 64 (+3)
 
 **근거**
 
+- 초대형 투자 유치 (5억 달러 이상 추정)
 - 투자 유치 신호
-- 주요 투자자 참여 (500 global)
-- 액셀러레이터 출신 (500 global)
+- 주요 투자자 참여 (Softbank)
 - 언론 언급
 - 투자 규모 증가 추세
-- 확인된 성장 신호: 4종
+- 확인된 성장 신호: 2종
 - 관련 거시경제 순풍 확인
 
 **왜 주목?**
 
-시드 전 단계 단계에서 53만 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 유명 액셀러레이터 출신이라는 신호가 있습니다. 성장 모멘텀이 감지됐습니다.
+단계에서 5억 달러 규모의 투자 유치가 확인됐습니다. 주요 투자자가 참여했습니다. 성장 모멘텀이 감지됐습니다.
 
 **투자 관점**
 
@@ -793,20 +858,20 @@
 
 **주의할 점**
 
-현재 공개된 실적 정보가 제한적입니다. 추가 확인이 필요합니다.
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다.
 
 **기사 / 출처**
 
-- **Vuun** — 투자 유치 (2026-11-18)
-  - Vuun raises $525K pre-seed round led by 500 Global - LatamList
-  - Google News · 2026-11-18 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMifEFVX3lxTE94T2I1RjMyUlAtWkpGVHBwS3B6SVdBUUN2NEZQZ3JvTHZTelQwVzJualRsekd6cDQwQWlBdVV0Mk5sdHMxQXJ5Wlk5ZWxCOXZmZFdDNTlUaEx3bHVNOTg2U3BzQVlVVDRzWXNmN2kzLVVOaWFzVkQtd1NubkfSAYIBQVVfeXFMUFJ3ZUU1Ny1wWWtRbUw0V3BrQUkzb1dONUI4MmdNMl8tS3ZDdmIzWnljQkRHNmJsR0p0V004VjBHanhhaGdfeURreGtFZ0Mzc2tVcjNqdWxkOW5yNmdEdUZab0JDV2FMd3F1S24xdzBFSzBqMFZrRm5IbjhqUzJaNjlaUQ?oc=5)
+- **Robots** — 투자 유치 (2026-11-16)
+  - Agile Robots raises $500 million led by SoftBank at $8.5 billion valuation - jawlah.co
+  - Google News · 2026-11-16 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5id1FCZnVrME9wamVjdUg0cWNNVGd0cWZzVmpVVDdzbGJmX0JTZ0pxakNxcHVyZ0hHQll6YUxrUQ?oc=5)
 
 ---
 
 
 ## 글로벌 공개시장
 
-### AI computing startup Lambda to raise $4B ahead of planned IPO — 57점 · WATCH · WATCH · 신뢰도 47%
+### AI computing startup Lambda to raise $4B ahead of planned IPO — 56점 · WATCH · WATCH · 신뢰도 47%
 
 - 종류: 상장 기업
 - 이벤트: 투자 유치, 상장(IPO)
@@ -821,7 +886,7 @@
 
 - **투자/성장**: 2026-10-07 · 상장 · 40억 달러 · 확정
 - **주요 투자자**: coatue
-- **점수 변화**: 55 → 57 (+2)
+- **점수 변화**: 57 → 56 (-1)
 
 **근거**
 
@@ -855,9 +920,60 @@
 ---
 
 
+## 글로벌 M&A
+
+### Billionaire Raises $720 Million Private Credit for Megha Buyout — 52점 · WATCH · ACQUIRE · 신뢰도 34%
+
+- 종류: 기타
+- 이벤트: 투자 유치, 인수합병
+- 단계: 확인 필요
+- 판정: WATCH
+- 기회 유형: ACQUIRE (인수)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: STABLE(안정) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> Indian billionaire P.V. Krishna Reddy has secured about 67 billion rupees ($720 million) from global private credit investors to buy out his uncle’s stake in Megha Engineering &amp; Infrastructures Lt
+
+- **투자/성장**: 2026-11-21 · 확인 필요 · 약 7.2억 달러 · 확정
+- **점수 변화**: 49 → 52 (+3)
+
+**근거**
+
+- 초대형 투자 유치 (5억 달러 이상 추정)
+- 투자 유치 신호
+- 언론 언급
+- 투자 규모 증가 추세
+- 확인된 성장 신호: 2종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+단계에서 약 7.2억 달러 규모의 투자 유치가 확인됐습니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다. 인수합병 이벤트는 대상 기업 가치 재평가로 이어질 수 있습니다.
+
+**주의할 점**
+
+투자 단계가 명확하지 않아 규모의 해석에 주의가 필요합니다. 투자금 출처(주요 VC)가 확인되지 않았습니다.
+
+**기사 / 출처**
+
+- **Billionaire** — 투자 유치 (2026-11-21)
+  - Indian billionaire P.V. Krishna Reddy has secured about 67 billion rupees ($720 million) from global private credit investors to buy out his uncle’s stake in Megha Engineering &amp; Infrastructures Lt
+  - bloomberg.com · 2026-11-21 · [원문 기사 보기 →](https://www.bloomberg.com/news/articles/2026-11-20/billionaire-raises-720-million-private-credit-for-megha-buyout)
+- **Billionaire** — 인수합병 (2026-11-21)
+  - Indian billionaire P.V. Krishna Reddy has secured about 67 billion rupees ($720 million) from global private credit investors to buy out his uncle’s stake in Megha Engineering &amp; Infrastructures Lt
+  - bloomberg.com · 2026-11-21 · [원문 기사 보기 →](https://www.bloomberg.com/news/articles/2026-11-20/billionaire-raises-720-million-private-credit-for-megha-buyout)
+
+---
+
+
 ## 한국 투자 & 스타트업
 
-### Hyperaccel raises $150M Series B with Krafton backing - Dealroom — 53점 · WATCH · INVEST · 신뢰도 39%
+### Hyperaccel raises $150M Series B with Krafton backing - Dealroom — 52점 · WATCH · INVEST · 신뢰도 39%
 
 - 종류: 스타트업
 - 이벤트: 투자 유치
@@ -872,7 +988,7 @@
 
 - **투자/성장**: 2026-09-13 · 시리즈 B · 약 1.5억 달러 · 확정
 - **주요 투자자**: accel
-- **점수 변화**: 51 → 53 (+2)
+- **점수 변화**: 53 → 52 (-1)
 
 **근거**
 
@@ -899,6 +1015,54 @@
 - **Hyperaccel** — 투자 유치 (2026-09-13)
   - Hyperaccel raises $150M Series B with Krafton backing - Dealroom
   - Google News · 2026-09-13 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMijwFBVV95cUxNLXVoemlXcnlSdDNyM0RtTWg0b2lIeFRJZjBkWDBIek94VVBOdjBIeEZzSlo1alZ1di1pRXc2d2k4azk4SEo5Sm13azB4cDJKOU9UT1ZMRkhBZTBFRjRWcTlEZDlhcVo0UFNBdVFybWtzTXFBdEtfMEVOYjdUTjZNWEduT2N4Vkl4cHpFaUNGaw?oc=5)
+
+---
+
+### 서울대 기술창업기업 엔바이오셀, 프리시리즈A 투자유치 - 머니투데이 — 51점 · WATCH · INVEST · 신뢰도 54%
+
+- 종류: 스타트업
+- 이벤트: 투자 유치
+- 단계: 시리즈 A
+- 판정: WATCH
+- 기회 유형: INVEST (투자)
+- 근거 품질: MEDIUM(보도·커뮤니티 수준)
+- 궤적: STABLE(안정) · 생애주기: WATCH(관찰)
+- 신규/재확인: 재확인
+
+> 서울대 기술창업기업 엔바이오셀, 프리시리즈A 투자유치 - 머니투데이
+
+- **투자/성장**: 2026-12-15 · 시리즈 A · 확정 · 2026-12-16 · 시리즈 A · 확정
+- **점수 변화**: 46 → 51 (+5)
+
+**근거**
+
+- 다수의 투자 유치 신호/출처
+- 다수의 확정 투자 기록
+- 언론 보도 확인
+- 최근 점수 가속 상승
+- 확인된 성장 신호: 2종
+- 관련 거시경제 순풍 확인
+
+**왜 주목?**
+
+투자 유치 신호가 확인된 기업입니다. 성장 모멘텀이 감지됐습니다.
+
+**투자 관점**
+
+투자 유치가 확인된 기업으로, 초기 단계라면 높은 성장 가능성이 있지만 실제 매출과 사업 지속 가능성은 추가 확인이 필요합니다.
+
+**주의할 점**
+
+투자금 출처(주요 VC)가 확인되지 않았습니다. 공개된 투자 규모 데이터가 제한적입니다.
+
+**기사 / 출처**
+
+- **서울대 기술창업기업 엔바이오셀, 프리시리즈A 투자유치 - 머니투데이** — 투자 유치 (2026-12-15)
+  - 서울대 기술창업기업 엔바이오셀, 프리시리즈A 투자유치 - 머니투데이
+  - Google News · 2026-12-15 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuOFhNZFJRaS11V3BacmlBSUVNbVRCMGVLMFg3NzNjVXVNSFp0WnJsRzRpazlPWUUza3F3dGhJcWo5SWVRdWtTeXk1NVJPNWFhMWVQa2o4VmZBMW9kVU5jSk1GOTRfTkN2NXfSAW9BVV95cUxPQnlJcHotLW1Yb2Jxb3lFbGVrbGdxRU9XQVJpcjhVdXdjNC1Ccm9lcTFxdHhVdkVWN3JUV0p5d0sxT2szTUZJUjhVNXFDajFnSTBNUGoybXVqdDZlc1Byc0lkVlpnR2lnbFZQQUw3Skk?oc=5)
+- **서울대 기술창업기업 엔바이오셀, 프리시리즈A 투자유치 - 머니투데이** — 투자 유치 (2026-12-16)
+  - 서울대 기술창업기업 엔바이오셀, 프리시리즈A 투자유치 - 머니투데이
+  - Google News · 2026-12-16 · [원문 기사 보기 →](https://news.google.com/rss/articles/CBMiakFVX3lxTFBuOFhNZFJRaS11V3BacmlBSUVNbVRCMGVLMFg3NzNjVXVNSFp0WnJsRzRpazlPWUUza3F3dGhJcWo5SWVRdWtTeXk1NVJPNWFhMWVQa2o4VmZBMW9kVU5jSk1GOTRfTkN2NXfSAW9BVV95cUxPQnlJcHotLW1Yb2Jxb3lFbGVrbGdxRU9XQVJpcjhVdXdjNC1Ccm9lcTFxdHhVdkVWN3JUV0p5d0sxT2szTUZJUjhVNXFDajFnSTBNUGoybXVqdDZlc1Byc0lkVlpnR2lnbFZQQUw3Skk?oc=5)
 
 ---
 
