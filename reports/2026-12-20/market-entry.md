@@ -1,0 +1,14 @@
+# 국내 진입 후보 (Market Entry)
+
+> 한국 뉴스에서 다뤄진 글로벌 제품/기업. 진입 시점 판단은 후보 수준입니다.
+
+- **[VC's](https://news.google.com/rss/articles/CBMigAFBVV95cUxPY20zOWtFRUptWnhRSlhNQ1l2dllNNUt4aWUxdjlfbU1OMnVmOGtUeHN6aG1OcW9RanNPQmFGUUdVX1ZqX19HRFBKTlVURmhYQlNxdml6RmtSWE5nSmhRQ3YxMkUzMUZ5SDRfTXJRXy1qWXdXcGhqTktyeGp1X0V6MQ?oc=5)** (점수 27, 신뢰도 34%) — [VC's Pick]韓 상륙한 리걸테크 '레고라', 시리즈E 투자 유치 - 이데일리
+- **[Day](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PejlsN21FbExwczRoU0FjQ0pfYU1ub2xTVEFTczhxQmdubEtEWEc4eHpCcXBVQTN5NXZzXzJqdDNwYU1IX1FWbEJpZGF1QlZfWDZXZzJCNFA1Y0RRR2FXREZxX3I?oc=5)** (점수 27, 신뢰도 34%) — 중진공, ‘KSC Day’ 개최…스타트업 해외 진출·투자 유치 지원 - 서울경제TV
+- **[Nintendo](https://news.google.com/rss/articles/CBMicEFVX3lxTE80NVpwZG5HODhhVnJ1NW56dGVnV2t1TDZVWUktWEZGMnE3VVZZZElNY3RwaVJlWFNiRlpZZzBLUE95MFBVOXAtMUZlSTdFMkd6Unh1bWpzVVVkeFZseTFNa0RpZzVzclMwSlVoWVVVRWY?oc=5)** (점수 20, 신뢰도 46%) — Nintendo Switch 2 『The Duskbloods』 2027년 3월 18일(목) 발매 결정. 특별 디자인의 Nintendo Switch 2 본체도 출시. - Nintendo
+- **[Skydive](https://news.ycombinator.com/item?id=50895017)** (점수 20, 신뢰도 54%) — Skydive
+- **[Chosunbiz](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRnZaOC1sRmVFQktJZnNhMUtmM2RnRy1DYnFuOG5wSkRXTFJnRlhCb1Zhc1MzUDRxUTVjVWdqU2VKNmpFTkxtT0Y5SU9xaXFFeUFnR09MeGVTSnBibk1VU2dMWDVzdEd0YXBsekxOblpvb0VIZ1ZGckpIdWxMeGVvbGczMF9GemdIUXMtNDU0RDJoOTFR0gGUAUFVX3lxTE9Gdlo4LWxGZUVCS0lmc2ExS2YzZGdHLUNicW44bnBKRFdMUmdGWEJvVmFzUzNQNHFRNWNVZ2pTZUo2akVOTG1PRjlJT3FpcUV5QWdHT0x4ZVNKcGJuTVVTZ0xYNXN0R3RhcGx6TE5uWm9vRUhnVkZySkh1bEx4ZW9sZzMwX0Z6Z0hRcy00NTREMmg5MVE?oc=5)** (점수 18, 신뢰도 46%) — [인터뷰] 션 유 이뱅스 부사장 “결제 현지화로 K콘텐츠·뷰티 신흥시장 진출 지원” - 조선비즈 - Chosunbiz
+- **[Think](https://news.google.com/rss/articles/CBMickFVX3lxTE82OVFCVm44NkpWSExlU0V2bWpQRkFMV2kwcm01QkFtNzRsVFFIMlQ3WG90c3JKT3lCSE41ZEV2bzJaZElKUTJLN3p1cjdLaUYxN3BYaEM4RFFGbUlQX3JsbkM0VTladHFGT0tOejhYNG1kdw?oc=5)** (점수 18, 신뢰도 26%) — "미식에 어울리는 전통주는 왜 없을까"…CJ가 찾은 해답 '자리' - KB Think
+- **[Vietnam](https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2F4OHctVXVDc2Nmazl5M3VXUTB2V01ucGc1MXhwYlgyTlBZNVMxb2ZZZ0FKRG5HYi1DTVlRZzVVc3Vrc0xJb1dVRkZfUmZSamhacVNFWGtuWXh3aFZWQTRhWkJKemNiTjBWa2Y1ZVZEeWhaamV0Ml95dVRiak1wSXlWVWhJZ2xEa3Y1TG11cjIxalVycWxOTVQ1RQ?oc=5)** (점수 18, 신뢰도 46%) — 테슬라는 베트남 자동차 시장 진출 시 어떤 어려움에 직면했습니까? - Vietnam.vn
+- **[Platum](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3X2VCR1hvTVh2QnVteGVRNHpIM2l3UFpmSVhoYmRmUDFKUi1KUXowNzEtRWZ3MjNJV1FVZXY3YjZFNFFvNGUzUA?oc=5)** (점수 18, 신뢰도 46%) — "한국은 이제 반드시 진출해야 할 시장", 실리콘밸리 초기 투자사가 서울에 AI·로봇 창업자 모은 이유 - 플래텀(Platum)
+- **[Razer](https://news.google.com/rss/articles/CBMibkFVX3lxTE1mMG13cGtkN3pVajlvMklBRFVMNzFzYnF3RF9obXY2OGFVYld3SXpfSjFVeWxNUnhGVXVjY2tpZnBKQlY4ZU45Qy12dzZxR3FxS0RJT0pFR2VNVHdta2NSWndZVjAwRy1iaGpzSlFB?oc=5)** (점수 17, 신뢰도 54%) — 레이저, 핫스왑 지원 65% 미니 게이밍 키보드 ‘Razer Reclusa X Mini 65%’ 출시 - koreasprint.com
+- **[Arc](https://www.producthunt.com/products/arc-ai-screen-assistant)** (점수 17, 신뢰도 54%) — Your mobile AI assistant on any screenDiscussion
