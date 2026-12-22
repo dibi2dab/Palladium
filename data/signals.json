@@ -1087438,5 +1087438,6648 @@
       "market_watch"
     ],
     "date": "2026-12-21"
+  },
+  {
+    "entity_id": "66964795f3db",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51002442",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "66964795f3db",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 213",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51002442",
+    "dedupe_key": "hn:213",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "385a62d0beb4",
+    "category": "news",
+    "source": "hackernews",
+    "description": "\"I can't give you that tokenizer\"",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50999227",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "385a62d0beb4",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 1742",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50999227",
+    "dedupe_key": "hn:1742",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a70a5960e269",
+    "category": "news",
+    "source": "hackernews",
+    "description": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51000839",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a70a5960e269",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 479",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51000839",
+    "dedupe_key": "hn:479",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "30a3b04dd1c6",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Kimi K3.2 Flash",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51000756",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "30a3b04dd1c6",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 477",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51000756",
+    "dedupe_key": "hn:477",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "077a99114eea",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Opus 5.6 and Sonnet 5.6",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50995718",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "077a99114eea",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 1140",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50995718",
+    "dedupe_key": "hn:1140",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1b9f0b154629",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50999634",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1b9f0b154629",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 344",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50999634",
+    "dedupe_key": "hn:344",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0b04cfad7639",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Upload your agent logs to accelerate open-source LLM research",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50996047",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0b04cfad7639",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 657",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50996047",
+    "dedupe_key": "hn:657",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c5102f1a8f97",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c5102f1a8f97",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 289",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "dedupe_key": "hn:289",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4e781c8d8837",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50987780",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "035397c44fd7",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Pi Roam",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50993391",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "035397c44fd7",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 785",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50993391",
+    "dedupe_key": "hn:785",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "19e06201243b",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51000025",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "19e06201243b",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 129",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51000025",
+    "dedupe_key": "hn:129",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "051edd53e6e0",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Apple Container (2025)",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50999318",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "051edd53e6e0",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 197",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50999318",
+    "dedupe_key": "hn:197",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "00562113afd9",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Google Antigravity on Android and iOS",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50994007",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "00562113afd9",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 459",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50994007",
+    "dedupe_key": "hn:459",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c1cd879dc5ca",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50999499",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c1cd879dc5ca",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 432",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50999499",
+    "dedupe_key": "hn:432",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "8ea9cd47b21d",
+    "category": "news",
+    "source": "hackernews",
+    "description": "macOS Golden Gate 27.3.1 Released",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50997263",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "8ea9cd47b21d",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 157",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50997263",
+    "dedupe_key": "hn:157",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "de9a017705f6",
+    "category": "news",
+    "source": "hackernews",
+    "description": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50992330",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "de9a017705f6",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 302",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50992330",
+    "dedupe_key": "hn:302",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4e4829103e5e",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Git 2.98",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50994523",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4e4829103e5e",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 195",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50994523",
+    "dedupe_key": "hn:195",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a8b30bea8bd0",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50995231",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a8b30bea8bd0",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 161",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50995231",
+    "dedupe_key": "hn:161",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c5141cdbbf99",
+    "category": "news",
+    "source": "hackernews",
+    "description": "GNM – Google's new open-source 3D digital human head engine",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50997015",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c5141cdbbf99",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 128",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50997015",
+    "dedupe_key": "hn:128",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "12c059091497",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50994499",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "12c059091497",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 138",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50994499",
+    "dedupe_key": "hn:138",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d390cb1aabdd",
+    "category": "news",
+    "source": "hackernews",
+    "description": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50998800",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c3414b259144",
+    "category": "news",
+    "source": "hackernews",
+    "description": "A protein-folding expert would like a word with mathematicians",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50991112",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c3414b259144",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 229",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50991112",
+    "dedupe_key": "hn:229",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f2b2e2736f0a",
+    "category": "news",
+    "source": "hackernews",
+    "description": "I am not afraid for the future of mathematics",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50989626",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f2b2e2736f0a",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 232",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50989626",
+    "dedupe_key": "hn:232",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "52cf664e6a41",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Starship Flight 16",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50997451",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "52cf664e6a41",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 248",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50997451",
+    "dedupe_key": "hn:248",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b24ef580c86f",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Bike Around NYC",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51000559",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2a7b3904ec6b",
+    "category": "news",
+    "source": "hackernews",
+    "description": "The unreasonable effectiveness of affine transformations",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50998337",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6c34a581d8d3",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Japan favoured by AI models when tested on open-ended cultural questions",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50993159",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "dff70027257a",
+    "category": "news",
+    "source": "hackernews",
+    "description": "OpenAI Voyager",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50990681",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "dff70027257a",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 619",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50990681",
+    "dedupe_key": "hn:619",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6f1ea0220ff7",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50998128",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6f1ea0220ff7",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 215",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50998128",
+    "dedupe_key": "hn:215",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "80d5b52b32f2",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Free the Firmware",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50987260",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "80d5b52b32f2",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 220",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50987260",
+    "dedupe_key": "hn:220",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "3fc5fc8f6656",
+    "category": "news",
+    "source": "hackernews",
+    "description": "EY study finds AI value is lost where work hasn’t been redesigned",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50984235",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "3fc5fc8f6656",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 322",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50984235",
+    "dedupe_key": "hn:322",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2124fd16865c",
+    "category": "news",
+    "source": "hackernews",
+    "description": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50990663",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2124fd16865c",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 356",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50990663",
+    "dedupe_key": "hn:356",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "918c5e164a47",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50989948",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "918c5e164a47",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 353",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50989948",
+    "dedupe_key": "hn:353",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1a6f566c9386",
+    "category": "news",
+    "source": "hackernews",
+    "description": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50989370",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1a6f566c9386",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 145",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50989370",
+    "dedupe_key": "hn:145",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "dd64a9ec2d19",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Sitting Congress members have ties to Anthropic",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51001448",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "dd64a9ec2d19",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 237",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51001448",
+    "dedupe_key": "hn:237",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "34ceb93a0448",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Portugal's largest bank shuts website and app after cyberattack",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50997270",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "34ceb93a0448",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 211",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50997270",
+    "dedupe_key": "hn:211",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f1188fcab459",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Darktable 5.8",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50991037",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f1188fcab459",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 307",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50991037",
+    "dedupe_key": "hn:307",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b5a317c9a012",
+    "category": "news",
+    "source": "hackernews",
+    "description": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50994244",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b5a317c9a012",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 631",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50994244",
+    "dedupe_key": "hn:631",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b2f0acc06c4a",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Working on Servo and improving the web platform for everyone",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50988234",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b2f0acc06c4a",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 441",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50988234",
+    "dedupe_key": "hn:441",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "867862afc644",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50984249",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "867862afc644",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 223",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50984249",
+    "dedupe_key": "hn:223",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "291b86abef06",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Meta Spies on Muse Conversations",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50989599",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "291b86abef06",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 480",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50989599",
+    "dedupe_key": "hn:480",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b55406b88838",
+    "category": "news",
+    "source": "hackernews",
+    "description": "The Anti-Singularity",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50991498",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b55406b88838",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 222",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50991498",
+    "dedupe_key": "hn:222",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "52aca4452e56",
+    "category": "product_launch",
+    "source": "hackernews",
+    "description": "제품 출시: Zhenwu M890 – AI chip launched by Alibaba based on T-Head Zhenwu M890 – AI chip",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=51000835",
+    "dedupe_key": "product",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0f108c212698",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50997945",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "cd8ada1fe5e6",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Not a great way for paying back what you learned from others",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50988103",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "cd8ada1fe5e6",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 1334",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50988103",
+    "dedupe_key": "hn:1334",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4bf231a757a6",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Ask HN: What are your predictions for 2027?",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50977627",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4bf231a757a6",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 768",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50977627",
+    "dedupe_key": "hn:768",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b9de6d58932e",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50997969",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a6ac36957193",
+    "category": "news",
+    "source": "hackernews",
+    "description": "An Update from the GameMaker Team",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50999149",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "08f34c23b94d",
+    "category": "news",
+    "source": "hackernews",
+    "description": "The next generation of game development",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50990964",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "03e74c45c935",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50983461",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "03e74c45c935",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 299",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50983461",
+    "dedupe_key": "hn:299",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "794222207850",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Unexpected goal drift during use of an internal model",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50982847",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "794222207850",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 571",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50982847",
+    "dedupe_key": "hn:571",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "26ef3fb09bd5",
+    "category": "news",
+    "source": "hackernews",
+    "description": "I hope Anthropic don’t bring an end to our luck",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50991352",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "26ef3fb09bd5",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 883",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50991352",
+    "dedupe_key": "hn:883",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "93bcf5de1e24",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Block Anthropic traffic from your websites",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50976255",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "93bcf5de1e24",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 1639",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50976255",
+    "dedupe_key": "hn:1639",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "64d5afa14882",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Iskierka – programming language for synthetic data generation",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50981562",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "64d5afa14882",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 109",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50981562",
+    "dedupe_key": "hn:109",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a0d201565707",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Denmark is the second country where nobody is buying gas cars anymore",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50995849",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c0bed655dec5",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Goodbye, Anthropic",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50983207",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c0bed655dec5",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 1730",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50983207",
+    "dedupe_key": "hn:1730",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d4cbb56e066f",
+    "category": "news",
+    "source": "hackernews",
+    "description": "It's already too late",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50978627",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d4cbb56e066f",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 904",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50978627",
+    "dedupe_key": "hn:904",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "53ba8e3495fa",
+    "category": "news",
+    "source": "hackernews",
+    "description": "MIT IAP 2027",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50984568",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "de90c877cb04",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50979538",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "de90c877cb04",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 170",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50979538",
+    "dedupe_key": "hn:170",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "fbdd88a00a54",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50984976",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "fbdd88a00a54",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 168",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50984976",
+    "dedupe_key": "hn:168",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "fc3ebbcb837e",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Show HN: A web browser for going down rabbit holes",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50975131",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "fc3ebbcb837e",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 480",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50975131",
+    "dedupe_key": "hn:480",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "daf57f50e00c",
+    "category": "news",
+    "source": "hackernews",
+    "description": "What models do when humanity disappears",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50979732",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "daf57f50e00c",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 122",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50979732",
+    "dedupe_key": "hn:122",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7c36713fe7cf",
+    "category": "news",
+    "source": "hackernews",
+    "description": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50972208",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7c36713fe7cf",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 385",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50972208",
+    "dedupe_key": "hn:385",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e83a5e6180e6",
+    "category": "news",
+    "source": "hackernews",
+    "description": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50987861",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e83a5e6180e6",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 176",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50987861",
+    "dedupe_key": "hn:176",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "30f472254136",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50975635",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "30f472254136",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 784",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50975635",
+    "dedupe_key": "hn:784",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9e8d277fc563",
+    "category": "news",
+    "source": "hackernews",
+    "description": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50982994",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9e8d277fc563",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 249",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50982994",
+    "dedupe_key": "hn:249",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "65f3e793a22a",
+    "category": "news",
+    "source": "hackernews",
+    "description": "TypeScript's new Content Mapper API is a big deal",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50974454",
+    "dedupe_key": null,
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "65f3e793a22a",
+    "category": "community",
+    "source": "hackernews",
+    "description": "Hacker News 점수 577",
+    "strength": 1,
+    "url": "https://news.ycombinator.com/item?id=50974454",
+    "dedupe_key": "hn:577",
+    "sources": [
+      "hackernews"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "dc0145787d12",
+    "category": "funding_round",
+    "source": "funding:eu_startups",
+    "description": "투자 유치: 시드(Seed) 300만 유로",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+    "dedupe_key": "round:SEED",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "dc0145787d12",
+    "category": "smart_money",
+    "source": "funding:eu_startups",
+    "description": "주요 투자자: general catalyst",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+    "dedupe_key": "inv:general catalyst",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "dc0145787d12",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": "OASYS NOW, a Delft-based health data intelligence company that helps hospitals draw insights from p",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+    "dedupe_key": null,
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "dc0145787d12",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": " OASYS NOW, a Delft-based health data intelligence company that helps hospitals draw insights from p",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+    "dedupe_key": "",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "117c4853c3e5",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": "CytaCoat, a Stockholm-based MedTech company developing anti-fouling and anti-biofilm surface coatin",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+    "dedupe_key": null,
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "117c4853c3e5",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": " CytaCoat, a Stockholm-based MedTech company developing anti-fouling and anti-biofilm surface coatin",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+    "dedupe_key": "",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "fcbdb4e0e7ad",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": "With European mobility startups experiencing a 27% year-on-year decline in VC investment, EIT Urban",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/",
+    "dedupe_key": null,
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "fcbdb4e0e7ad",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": " With European mobility startups experiencing a 27% year-on-year decline in VC investment, EIT Urban",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/",
+    "dedupe_key": "",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "de25198b9a04",
+    "category": "funding_round",
+    "source": "funding:eu_startups",
+    "description": "투자 유치: 시드(Seed) 2,100만 유로",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+    "dedupe_key": "round:SEED",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "de25198b9a04",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+    "dedupe_key": null,
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "de25198b9a04",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": " Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+    "dedupe_key": "",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4ab28935e32c",
+    "category": "ma_signal",
+    "source": "funding:eu_startups",
+    "description": "인수합병: Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to €30 m",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/",
+    "dedupe_key": "ma",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4ab28935e32c",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": " Zeno, a Rotterdam-based legal AI startup that builds research and reasoning technology for law firm",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/",
+    "dedupe_key": "",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a466b53d433e",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": "This article is visible for CLUB members only. If you are already a member but don’t see the conten",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-14-dec-18/",
+    "dedupe_key": null,
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a466b53d433e",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": " This article is visible for CLUB members only. If you are already a member but don’t see the conten",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-14-dec-18/",
+    "dedupe_key": "",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "cf020ac6e58a",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": "simpleclub, a German AI-powered platform for professional development, has received an additional €",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
+    "dedupe_key": null,
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "cf020ac6e58a",
+    "category": "news",
+    "source": "funding:eu_startups",
+    "description": " simpleclub, a German AI-powered platform for professional development, has received an additional €",
+    "strength": 1,
+    "url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
+    "dedupe_key": "",
+    "sources": [
+      "funding:eu_startups"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ec10f48950a8",
+    "category": "funding_round",
+    "source": "funding:tech.eu",
+    "description": "투자 유치: 시드(Seed) 2,100만 유로",
+    "strength": 1,
+    "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+    "dedupe_key": "round:SEED",
+    "sources": [
+      "funding:tech.eu"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ec10f48950a8",
+    "category": "news",
+    "source": "funding:tech.eu",
+    "description": "European AI lab Desert Ant Labs hasraised €21 million in seed funding in a round co-led by Plural an",
+    "strength": 1,
+    "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+    "dedupe_key": null,
+    "sources": [
+      "funding:tech.eu"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ec10f48950a8",
+    "category": "news",
+    "source": "funding:tech.eu",
+    "description": "European AI lab Desert Ant Labs hasraised €21 million in seed funding in a round co-led by Plural an",
+    "strength": 1,
+    "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+    "dedupe_key": "",
+    "sources": [
+      "funding:tech.eu"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ce44e0e20f7c",
+    "category": "funding_round",
+    "source": "funding:tech.eu",
+    "description": "투자 유치: 시드 전 단계(Pre-Seed) 700만 달러",
+    "strength": 1,
+    "url": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/",
+    "dedupe_key": "round:PRE_SEED",
+    "sources": [
+      "funding:tech.eu"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ce44e0e20f7c",
+    "category": "news",
+    "source": "funding:tech.eu",
+    "description": "Sablefell, a British cybersecurity company developing AI defences for critical infrastructure operat",
+    "strength": 1,
+    "url": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/",
+    "dedupe_key": null,
+    "sources": [
+      "funding:tech.eu"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ce44e0e20f7c",
+    "category": "news",
+    "source": "funding:tech.eu",
+    "description": "Sablefell, a British cybersecurity company developing AI defences for critical infrastructure operat",
+    "strength": 1,
+    "url": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/",
+    "dedupe_key": "",
+    "sources": [
+      "funding:tech.eu"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "aedb817ea0b9",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Avere Therapeutics, Inc. (AVRX) Material agreement entered into | Acquisition/as",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001661059/000119312526500385/d190678dex109.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "aedb817ea0b9",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Acquisition/asset disposition completed | Operating results/financ",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001661059/000119312526500385/d190678dex109.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9770a72acecc",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: McKinley Acquisition Corp (MKLY) Material agreement entered into | 8-K item 1.02",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002067592/000121390026130284/ea031420901ex10-13.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9770a72acecc",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 1.02 | 8-K item 2.03 FORM OF PROMISSORY NOTE [8-K] 2026-1",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002067592/000121390026130284/ea031420901ex10-13.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4da6f444bd48",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Regulation FD disclosure | 8-K item 9.01 EX-99.1 [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002094433/000119312526504492/d214096dex991.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4da6f444bd48",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Regulation FD disclosure | 8-K item 9.01 EX-99.1 [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002094433/000119312526504492/d214096dex991.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "082c4658d908",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: CLOUDASTRUCTURE, INC. (CSAI) Material agreement entered into | Unregistered equi",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001709628/000168316826009567/cloud_ex0201.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "082c4658d908",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Unregistered equity sale | Other material event AGREEMENT AND PLAN",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001709628/000168316826009567/cloud_ex0201.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b50f4f177261",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Director/officer change | Regulation FD disclosure | 8-K item 9.01 EXHIBIT 10.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000744218/000110465926137326/tm2631914d1_ex10-1.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b50f4f177261",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Director/officer change | Regulation FD disclosure | 8-K item 9.01 EXHIBIT 10.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000744218/000110465926137326/tm2631914d1_ex10-1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ba8a360af674",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 9.01 SHARE PURCHASE AGREEMENT [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001910975/000168316826009588/rapidline_ex1001.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ba8a360af674",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 9.01 SHARE PURCHASE AGREEMENT [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001910975/000168316826009588/rapidline_ex1001.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6f7cb090b0d8",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Axiom Intelligence Acquisition Corp 1 (AXIN) Material agreement entered into | R",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002057030/000121390026129877/ea031542101ex2-1.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6f7cb090b0d8",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 FIRST AMENDMENT TO BUSINE",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002057030/000121390026129877/ea031542101ex2-1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7332891d19e0",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001751008/000119312526498548/d175026d8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7332891d19e0",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001751008/000119312526498548/d175026d8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "533e17664ac4",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EX-99.4 [8-K/A] 2026-12-17",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000730272/000162828026080081/a20261217-ex994.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "533e17664ac4",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EX-99.4 [8-K/A] 2026-12-17",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000730272/000162828026080081/a20261217-ex994.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7bc3a0cff7b3",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Other material event | 8-K item 9.01 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001576427/000119312526498526/d169843d8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7bc3a0cff7b3",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Other material event | 8-K item 9.01 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001576427/000119312526498526/d169843d8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a1159d883c5a",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Cottonwood Communities, Inc. Acquisition/asset disposition completed | Unregiste",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001692951/000169295126000246/cci-20261214.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a1159d883c5a",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Acquisition/asset disposition completed | Unregistered equity sale | 8-K item 9.01 8-K [8-K] 2026-12",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001692951/000169295126000246/cci-20261214.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "27c679cc9345",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EX-99.3 [8-K/A] 2026-12-18",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000004127/000000412726000066/exhibit993-unauditedprofor.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "27c679cc9345",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EX-99.3 [8-K/A] 2026-12-18",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000004127/000000412726000066/exhibit993-unauditedprofor.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "73491516950f",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EX-99.3 [8-K/A] 2026-12-17",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001092796/000119312526501352/swbi-ex99_3.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "73491516950f",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EX-99.3 [8-K/A] 2026-12-17",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001092796/000119312526501352/swbi-ex99_3.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2f433a7fc7ad",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Other material event | 8-K item 9.01 FORM 8-K [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001649904/000110465926137100/tm2631842d1_8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2f433a7fc7ad",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Other material event | 8-K item 9.01 FORM 8-K [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001649904/000110465926137100/tm2631842d1_8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "071749d33b4e",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: APEX Tech Acquisition Inc. (TRAD) Material agreement entered into | 8-K item 1.0",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002085485/000149315226057682/form8-k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "071749d33b4e",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 1.02 | 8-K item 9.01 8-K [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002085485/000149315226057682/form8-k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f64058d55d19",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 8-K [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001683606/000119312526504359/d157020d8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f64058d55d19",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 8-K [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001683606/000119312526504359/d157020d8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "977264b1f506",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 9.01 8-K [8-K] 2026-12-18",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001690334/000119312526501998/d211895d8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "977264b1f506",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 9.01 8-K [8-K] 2026-12-18",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001690334/000119312526501998/d211895d8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1177dff98ea2",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 2.03 | Other material event EX-4.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000026780/000119312526497628/d190302dex41.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1177dff98ea2",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 2.03 | Other material event EX-4.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000026780/000119312526497628/d190302dex41.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a7b0748af58a",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 9.01 EX-2.1 [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001861795/000119312526505713/d188090dex21.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a7b0748af58a",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 9.01 EX-2.1 [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001861795/000119312526505713/d188090dex21.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1fd97d3b06f0",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 2.03 | 8-K item 9.01 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000078890/000114036126048328/ef20087677_8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1fd97d3b06f0",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 2.03 | 8-K item 9.01 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000078890/000114036126048328/ef20087677_8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6010ea7c939f",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EXHIBIT 99.3 [8-K/A] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001746129/000114036126048179/ef20087583_ex99-3.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6010ea7c939f",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EXHIBIT 99.3 [8-K/A] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001746129/000114036126048179/ef20087583_ex99-3.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "35489af171f4",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 FORM 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001824403/000110465926137629/tm2631928d1_8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "35489af171f4",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 FORM 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001824403/000110465926137629/tm2631928d1_8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "40ffdcd19b1c",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: StoneBridge Acquisition II Corp (APAC) Material agreement entered into | Regulat",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002043630/000143774926040058/apac20261215_8k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "40ffdcd19b1c",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 FORM 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002043630/000143774926040058/apac20261215_8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b6063956c34a",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EX-2.1 [8-K/A] 2026-12-18",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001288855/000149315226057298/ex2-1.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b6063956c34a",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EX-2.1 [8-K/A] 2026-12-18",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001288855/000149315226057298/ex2-1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "3c97dafd2e82",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Other material event | 8-K item 9.01 FORM 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001385849/000106299326006578/form8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "3c97dafd2e82",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Other material event | 8-K item 9.01 FORM 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001385849/000106299326006578/form8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5304eb527888",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001802665/000110465926137591/hrmy-20261215x8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5304eb527888",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001802665/000110465926137591/hrmy-20261215x8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7077b9b86dce",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Andersons, Inc. (ANDE) Material agreement entered into | Acquisition/asset dispo",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000821026/000082102626000163/ande-20261211.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7077b9b86dce",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Acquisition/asset disposition completed | 8-K item 2.03 8-K [8-K] ",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000821026/000082102626000163/ande-20261211.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "412cedaaf9b0",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Unregistered equity sale | 8-K item 9.01 EXCHANGE, SETTLEMENT AND",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001434601/000168316826009606/tmgi_ex1018.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "412cedaaf9b0",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Unregistered equity sale | 8-K item 9.01 EXCHANGE, SETTLEMENT AND ",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001434601/000168316826009606/tmgi_ex1018.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f88117720909",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Constellation Acquisition Corp I (CSTAF) Material agreement entered into | 8-K i",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001834032/000121390026131099/ea031610401ex2-1.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f88117720909",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 9.01 FIRST AMENDMENT TO THE BUSINESS COMBINATION AGREEMEN",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001834032/000121390026131099/ea031610401ex2-1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2ab6b7dcb345",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: D. Boral Acquisition I Corp. (DBCA) Material agreement entered into | Unregister",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002095161/000121390026130594/ea0315528-8k425_dboralacq1.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2ab6b7dcb345",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Unregistered equity sale | Regulation FD disclosure CURRENT REPORT",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002095161/000121390026130594/ea0315528-8k425_dboralacq1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "474496b68c2d",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: TPG Mortgage Investment Trust, Inc. (MITN) Acquisition/asset disposition complet",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001514281/000162828026080698/exhibit991-closingpr12x21x.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "474496b68c2d",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Acquisition/asset disposition completed | 8-K item 3.03 | Director/officer change EX-99.1 [8-K] 2026",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001514281/000162828026080698/exhibit991-closingpr12x21x.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "892f7855b162",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Irenic Acquisition Corp. (IACQ) Material agreement entered into | Unregistered e",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002122505/000110465926139299/tm2632156d1_ex2-1.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "892f7855b162",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Unregistered equity sale | 8-K item 9.01 EXHIBIT 2.1 [8-K] 2026-12",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002122505/000110465926139299/tm2632156d1_ex2-1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5e564079962b",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Fulcrum Therapeutics, Inc. (FULC) Material agreement entered into | Acquisition/",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001680581/000119312526503413/d189469d8k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5e564079962b",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Acquisition/asset disposition completed | Operating results/financ",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001680581/000119312526503413/d189469d8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "97d265bcf0e1",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Director/officer change | 8-K item 9.01 EX-10.1 [8-K] 2026-12-17",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001681622/000168162226000090/exhibit101-formacceleratio.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "97d265bcf0e1",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Director/officer change | 8-K item 9.01 EX-10.1 [8-K] 2026-12-17",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001681622/000168162226000090/exhibit101-formacceleratio.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a2c006928f20",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Other material event | 8-K item 9.01 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001754301/000162828026079728/fox-20261216.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a2c006928f20",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Other material event | 8-K item 9.01 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001754301/000162828026079728/fox-20261216.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "17f620f09c4e",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Zoned Properties, Inc. (ZDPY) Material agreement entered into | Regulation FD di",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001279620/000121390026130908/ea031596301ex2-1.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "17f620f09c4e",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Regulation FD disclosure | 8-K item 9.01 AGREEMENT AND PLAN OF MER",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001279620/000121390026130908/ea031596301ex2-1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "86aab8372ca6",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 8-K/A [8-K/A] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002000775/000182912626013504/vesicortherapeutics_8ka.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "86aab8372ca6",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 8-K/A [8-K/A] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002000775/000182912626013504/vesicortherapeutics_8ka.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "70e03627a717",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Unregistered equity sale 8-K [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000046129/000110465926139646/alnt-20261217x8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "70e03627a717",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Unregistered equity sale 8-K [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000046129/000110465926139646/alnt-20261217x8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e49ced99de28",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Rising Dragon Acquisition Corp. (RDAC) Material agreement entered into | 8-K ite",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002018145/000121390026130656/ea0315859-8k_rising.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e49ced99de28",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 2.03 | 8-K item 9.01 CURRENT REPORT [8-K] 2026-12-18",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002018145/000121390026130656/ea0315859-8k_rising.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1738eff28df1",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Black Spade Acquisition III Co (BIII) 8-K item 5.07 | Other material event FORM",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002087087/000110465926139399/tm2632312d1_8k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1738eff28df1",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 5.07 | Other material event FORM 8-K [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002087087/000110465926139399/tm2632312d1_8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "baeb959a20ea",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Director/officer change | 8-K item 9.01 AMENDED AND RESTATED 2025 INDUCEMENT AWARD PLAN [8-K] 2026-1",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000833640/000121390026130504/ea031544801ex10-1.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "baeb959a20ea",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Director/officer change | 8-K item 9.01 AMENDED AND RESTATED 2025 INDUCEMENT AWARD PLAN [8-K] 2026-1",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000833640/000121390026130504/ea031544801ex10-1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f05812155f1e",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Westin Acquisition Corp (WSTN) 10-K/A 10-K/A [10-K/A] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002076192/000149315226056935/form10-ka.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f05812155f1e",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "10-K/A 10-K/A [10-K/A] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002076192/000149315226056935/form10-ka.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "514227c08f2c",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 5.07 | Other material event | 8-K item 9.01 EX-99.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000842717/000119312526497623/brbs-ex99_1.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "514227c08f2c",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 5.07 | Other material event | 8-K item 9.01 EX-99.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000842717/000119312526497623/brbs-ex99_1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e830af04d581",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: RF Acquisition Corp III (RFAM) 10-K 10-K [10-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002091712/000182912626013462/rfacquisitioncorp3_10k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e830af04d581",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "10-K 10-K [10-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002091712/000182912626013462/rfacquisitioncorp3_10k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1c154d99f36b",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Other material event CURRENT REPORT [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001009891/000121390026129720/ea0315610-8k_airindustries.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1c154d99f36b",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Other material event CURRENT REPORT [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001009891/000121390026129720/ea0315610-8k_airindustries.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f68962414bc4",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Director/officer change | 8-K item 5.07 | Other material event EX-99.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001538263/000153826326000128/htbpressrelease-receipto.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f68962414bc4",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Director/officer change | 8-K item 5.07 | Other material event EX-99.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001538263/000153826326000128/htbpressrelease-receipto.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "29130b82ca21",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Other material event | 8-K item 9.01 EX-99.1 [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000927628/000119312526504393/d193636dex991.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "29130b82ca21",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Other material event | 8-K item 9.01 EX-99.1 [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000927628/000119312526504393/d193636dex991.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c10c2049e668",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Iridium Communications Inc. (IRDM) Acquisition/asset disposition completed | 8-K",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001418819/000095010326019386/dp258758_8k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c10c2049e668",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Acquisition/asset disposition completed | 8-K item 3.01 | 8-K item 3.03 FORM 8-K [8-K] 2026-12-17",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001418819/000095010326019386/dp258758_8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f40ca81c2c5f",
+    "category": "product_launch",
+    "source": "sec_edgar",
+    "description": "제품 출시: LiveOne, Inc. (LVO) Operating results/financials released | Regulation FD disclo",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001491419/000121390026130560/ea031590401ex99-1.htm",
+    "dedupe_key": "product",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f40ca81c2c5f",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Operating results/financials released | Regulation FD disclosure | 8-K item 9.01 PRESS RELEASE, DATE",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001491419/000121390026130560/ea031590401ex99-1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "33adf7fb7777",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Goodvision AI Holding Ltd (ALIS) Material agreement entered into | 8-K item 1.02",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002026767/000149315226057073/form8-k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "33adf7fb7777",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 1.02 | Acquisition/asset disposition completed 8-K [8-K] ",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002026767/000149315226057073/form8-k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6f78cb3aba7d",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EX-99.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000811830/000081183026000067/ex991pro-forma093026.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6f78cb3aba7d",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 9.01 EX-99.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000000811830/000081183026000067/ex991pro-forma093026.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b80cbb1f1d62",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "10-K/A 10-K/A [10-K/A] 2026-12-18",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001320350/000119312526503186/lnsr-20251231.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b80cbb1f1d62",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "10-K/A 10-K/A [10-K/A] 2026-12-18",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001320350/000119312526503186/lnsr-20251231.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9c5d2f7a7f7c",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "EX-4.3 EX-4.3 [10-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001961847/000149315226057690/ex4-3.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9c5d2f7a7f7c",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "EX-4.3 EX-4.3 [10-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001961847/000149315226057690/ex4-3.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2971026595d9",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Drugs Made In America Acquisition Corp. (DMAA) Material agreement entered into |",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002028614/000147793226007550/dmaau_ex991.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2971026595d9",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 2.03 | 8-K item 9.01 DEFINITIVE INTERIM INVESTMENT AND SP",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002028614/000147793226007550/dmaau_ex991.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6fc8a2297ce1",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 2.03 | 8-K item 9.01 8-K [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001389170/000119312526503758/d160598d8k.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6fc8a2297ce1",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | 8-K item 2.03 | 8-K item 9.01 8-K [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001389170/000119312526503758/d160598d8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9346e84f2ffe",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Regulation FD disclosure | Other material event | 8-K item 9.01 EX-99.2 [8-K] 2026-12-17",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001702750/000119312526501547/by-ex99_2.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9346e84f2ffe",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Regulation FD disclosure | Other material event | 8-K item 9.01 EX-99.2 [8-K] 2026-12-17",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001702750/000119312526501547/by-ex99_2.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f01e6e0ada27",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Intercontinental Exchange, Inc. (ICE) Acquisition/asset disposition completed |",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001571949/000119312526502195/d130585d8k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f01e6e0ada27",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Acquisition/asset disposition completed | Regulation FD disclosure | Other material event 8-K [8-K] ",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001571949/000119312526502195/d130585d8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "38629a0b8750",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Spark I Acquisition Corp (SPKLF) Other material event FORM 8-K [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001884046/000110465926139308/tm2632301d1_8k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "38629a0b8750",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Other material event FORM 8-K [8-K] 2026-12-21",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001884046/000110465926139308/tm2632301d1_8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5642b5948c56",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: Rocket Lab Corp (RKLB) Material agreement entered into | Acquisition/asset dispo",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001819994/000175392626002444/g086077_8k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5642b5948c56",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Material agreement entered into | Acquisition/asset disposition completed | 8-K item 2.03 8-K [8-K] ",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001819994/000175392626002444/g086077_8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "701ce42605fa",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "EX-4.12 EX-4.12 [10-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001124804/000162828026079773/ex-412descriptionofsecurit.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "701ce42605fa",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "EX-4.12 EX-4.12 [10-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001124804/000162828026079773/ex-412descriptionofsecurit.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "59efa69899ca",
+    "category": "ma_signal",
+    "source": "sec_edgar",
+    "description": "인수합병: YHN Acquisition I Ltd (YHNAF) 8-K item 1.02 | 8-K item 3.01 | Other material eve",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002020987/000168316826009672/yhn_8k.htm",
+    "dedupe_key": "ma",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "59efa69899ca",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 1.02 | 8-K item 3.01 | Other material event CURRENT REPORT [8-K] 2026-12-18",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000002020987/000168316826009672/yhn_8k.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a1a8a44c58c2",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 5.07 | Other material event EX-10.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001962011/000149315226056899/ex10-1.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a1a8a44c58c2",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "8-K item 5.07 | Other material event EX-10.1 [8-K] 2026-12-15",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001962011/000149315226056899/ex10-1.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2c5b37bf274b",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Regulation FD disclosure 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001851322/000119312526499452/ck0001851322-20261215.htm",
+    "dedupe_key": null,
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2c5b37bf274b",
+    "category": "news",
+    "source": "sec_edgar",
+    "description": "Regulation FD disclosure 8-K [8-K] 2026-12-16",
+    "strength": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001851322/000119312526499452/ck0001851322-20261215.htm",
+    "dedupe_key": "",
+    "sources": [
+      "sec_edgar"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "87eb6b7b5c43",
+    "category": "product_launch",
+    "source": "market_news",
+    "description": "제품 출시: CITIC Securities Unit Debuts GIFT City Stock Futures CLSA carried out its first",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/citic-owned-firm-debuts-stock-futures-in-india-low-tax-hub",
+    "dedupe_key": "product",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "87eb6b7b5c43",
+    "category": "news",
+    "source": "market_news",
+    "description": "CLSA carried out its first single-stock futures trade at India’s low-tax hub on Monday, according to",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/citic-owned-firm-debuts-stock-futures-in-india-low-tax-hub",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ada72d479349",
+    "category": "news",
+    "source": "market_news",
+    "description": "Reckitt Benckiser Group Plc trimmed its sales forecast once again, citing declining revenue in China",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ada72d479349",
+    "category": "news",
+    "source": "market_news",
+    "description": "Reckitt Benckiser Group Plc trimmed its sales forecast once again, citing declining revenue in China",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "85df124742b9",
+    "category": "news",
+    "source": "market_news",
+    "description": "Radiant World Founder Pinkesh Nahar has been accused of being behind one of the biggest commodity fr",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "85df124742b9",
+    "category": "news",
+    "source": "market_news",
+    "description": "Radiant World Founder Pinkesh Nahar has been accused of being behind one of the biggest commodity fr",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9b1c65f2fa6f",
+    "category": "news",
+    "source": "market_news",
+    "description": "India’s banking cash squeeze is worsening, with tax payments by companies driving the liquidity shor",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9b1c65f2fa6f",
+    "category": "news",
+    "source": "market_news",
+    "description": "India’s banking cash squeeze is worsening, with tax payments by companies driving the liquidity shor",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "eb4078555368",
+    "category": "news",
+    "source": "market_news",
+    "description": "Horizons Middle East & Africa 12/22/2026 (Video)",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/horizons-middle-east-africa-12-22-2026-video",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "eb4078555368",
+    "category": "news",
+    "source": "market_news",
+    "description": "Horizons Middle East & Africa 12/22/2026 (Video)",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/horizons-middle-east-africa-12-22-2026-video",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "65d4a2700cd5",
+    "category": "news",
+    "source": "market_news",
+    "description": "UK government borrowing came in lower than expected in November, in a rare moment of good news for C",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "65d4a2700cd5",
+    "category": "news",
+    "source": "market_news",
+    "description": "UK government borrowing came in lower than expected in November, in a rare moment of good news for C",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2e70b3b62e29",
+    "category": "news",
+    "source": "market_news",
+    "description": "Israeli Prime Minister Gadi Eisenkot is set to meet President Donald Trump at his Mar-a-Lago resort",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-later-tuesday-video",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2e70b3b62e29",
+    "category": "news",
+    "source": "market_news",
+    "description": "Israeli Prime Minister Gadi Eisenkot is set to meet President Donald Trump at his Mar-a-Lago resort ",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-later-tuesday-video",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "cdaa5bf1c83b",
+    "category": "news",
+    "source": "market_news",
+    "description": "Asian chip stocks declined as investors rotated out of semiconductors and into other sectors, echoin",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "cdaa5bf1c83b",
+    "category": "news",
+    "source": "market_news",
+    "description": "Asian chip stocks declined as investors rotated out of semiconductors and into other sectors, echoin",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "860c6efa909d",
+    "category": "news",
+    "source": "market_news",
+    "description": "FTSE 100 Live: UK GDP Revised Lower in Third Quarter as Housebuilding Drags",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/live-blog/2026-12-22/ftse-100-live-uk-gdp-trade-data-pound-bonds-ai-stocks-oil-price-what-s-moving-uk-markets-right-now-markets-today",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "860c6efa909d",
+    "category": "news",
+    "source": "market_news",
+    "description": "FTSE 100 Live: UK GDP Revised Lower in Third Quarter as Housebuilding Drags",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/live-blog/2026-12-22/ftse-100-live-uk-gdp-trade-data-pound-bonds-ai-stocks-oil-price-what-s-moving-uk-markets-right-now-markets-today",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "469b4f9dfd8c",
+    "category": "news",
+    "source": "market_news",
+    "description": "European mining stocks are finishing the year among the region’s weakest sectors, a sharp turnaround",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "469b4f9dfd8c",
+    "category": "news",
+    "source": "market_news",
+    "description": "European mining stocks are finishing the year among the region’s weakest sectors, a sharp turnaround",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4ce41cf5eda2",
+    "category": "news",
+    "source": "market_news",
+    "description": "UK stocks are on track to beat Wall Street on a total-return basis for the second year in a row, lif",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "4ce41cf5eda2",
+    "category": "news",
+    "source": "market_news",
+    "description": "UK stocks are on track to beat Wall Street on a total-return basis for the second year in a row, lif",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0075b93f17ef",
+    "category": "ma_signal",
+    "source": "market_news",
+    "description": "인수합병: Top Polish Arms Producer PGZ Eyes Takeovers on NATO’s Eastern Flank PGZ SA is lo",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
+    "dedupe_key": "ma",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0075b93f17ef",
+    "category": "news",
+    "source": "market_news",
+    "description": "PGZ SA is looking for acquisitions on NATO’s eastern flank as Poland’s largest arms producer sees re",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e66f47e4cd37",
+    "category": "news",
+    "source": "market_news",
+    "description": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-big",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e66f47e4cd37",
+    "category": "news",
+    "source": "market_news",
+    "description": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-big",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9a88a456ea8a",
+    "category": "news",
+    "source": "market_news",
+    "description": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day b",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9a88a456ea8a",
+    "category": "news",
+    "source": "market_news",
+    "description": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day b",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "80d6fdf7ff80",
+    "category": "news",
+    "source": "market_news",
+    "description": "Copper wavered around $12,000 a ton, as traders weighed mounting concerns over supplies from Chile t",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+    "dedupe_key": null,
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "80d6fdf7ff80",
+    "category": "news",
+    "source": "market_news",
+    "description": "Copper wavered around $12,000 a ton, as traders weighed mounting concerns over supplies from Chile t",
+    "strength": 1,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+    "dedupe_key": "",
+    "sources": [
+      "market_news"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "13d640fbfc55",
+    "category": "news",
+    "source": "producthunt",
+    "description": "An open-source AI employee for your whole teamDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/openwaka",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1f38b93d5b16",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Agentic security to fix hidden risks in your codeDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/coderabbit",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c0b6659cc7a4",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Find the AI agent making your Mac run hotDiscussion|",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/whatsup",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "fdec1b1480b7",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Design in your repo, by hand or with any AI agentDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/elyx-2",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5531f56eb197",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Your year of travel, drawn on a globeDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/year-of-travel",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "327d4193b48e",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Reframe videos and remove objects without a reshootDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/descript",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6d541fd7afe5",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Text a shopper that buys, tracks and handles your returnsDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/boski",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b9bac9643ad1",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Save to Google Sheets without switching tabsDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/add-to-sheets",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b1607972a823",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Talk to 100 customers this week without booking one call",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1ef0cdb54b8f",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Visual canvas for agents + humans to design togetherDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/cape-2",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "eb4e5c555bd9",
+    "category": "news",
+    "source": "producthunt",
+    "description": "The action layer for agents across the signed-in webDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/agentweb-3",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "24ea17385a45",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Private iPhone browser where your data + AI stays on deviceDiscu",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/lake-browser",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "fea65384530e",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Hire AI teammates that own whole jobs, like QA or on-callDiscussio",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/tembo-bots",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "221c43162496",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Local-first AI canvas for image, video, and 3D workflowsDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/lomra",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ffad1afccee3",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Bring your 20-year-old wired Apple Mouse up to speedD",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/a1152-mouse-performance",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "8624d43cf7ad",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Pull context from your tools and generate on-brand decksDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/pitch",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "92a3ca417e24",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Like Git before your agents write code - prevent conflictsDiscussio",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/foremerge",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d32f55bd519b",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Buy, read, and track all your books in one beautiful placeDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/readwise",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "35f1a162aa7b",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Run Claude Code and Codex in one Mac appDiscussion|",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/raycast",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5a64a7f175d4",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Talk to your SEO data in ChatGPT, Claude, Cursor, and CodexDiscussion<",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/screpy",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0b97f03166e5",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Faster AI for everyday tasks and parallel agentsDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/google",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b7a1c3c3c3ad",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Play chess, improve your game, and share your journeyDiscussio",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/take-take-take",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "708334d51add",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Slide on any ingredient of your song to reshape it liveDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/suno",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5c1f32088f53",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Open-source Next.js runtime for Cloudflare WorkersDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/upwind",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c21c5cb3734b",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Garbage collection days for 1,600+ cities in JapanDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/circul",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "59fa4e3d7ff8",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Talk to satellites. Track what’s really happening on Earth.Discussio",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/aureum-3",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7fd4e3a246de",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Open-weight full-duplex voice agent with 77 ms latencyDiscussion<",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/fish-speech",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b212c4266965",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Open-source compliance database for AI agentsDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/zizka-ai",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f76223ca27d1",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Your AI coding agents, in the Mac notchDiscussion|",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/perch-15",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6bd02629617c",
+    "category": "news",
+    "source": "producthunt",
+    "description": "Test your AI agent in simulated Gmail, Slack and moreDiscussion",
+    "strength": 1,
+    "url": "https://www.producthunt.com/products/hue-5",
+    "dedupe_key": null,
+    "sources": [
+      "producthunt"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7c0560fcce25",
+    "category": "news",
+    "source": "github_trending",
+    "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c",
+    "strength": 1,
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7c0560fcce25",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 53750",
+    "strength": 2,
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f798ac76e4d1",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "strength": 1,
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f798ac76e4d1",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 9473",
+    "strength": 2,
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a2bd84e38fd3",
+    "category": "news",
+    "source": "github_trending",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "strength": 1,
+    "url": "https://github.com/google/GNM",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a2bd84e38fd3",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 7302",
+    "strength": 2,
+    "url": "https://github.com/google/GNM",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6f806e1028f5",
+    "category": "news",
+    "source": "github_trending",
+    "description": "The #1 Open Source Pentest Harness",
+    "strength": 1,
+    "url": "https://github.com/openhackai/OpenHack",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6f806e1028f5",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 4396",
+    "strength": 2,
+    "url": "https://github.com/openhackai/OpenHack",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5d804a3dbe8c",
+    "category": "news",
+    "source": "github_trending",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, vi",
+    "strength": 1,
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5d804a3dbe8c",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 133627",
+    "strength": 2,
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ac3a5566cea1",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust",
+    "strength": 1,
+    "url": "https://github.com/fastrepl/anarlog",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ac3a5566cea1",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 12793",
+    "strength": 2,
+    "url": "https://github.com/fastrepl/anarlog",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0c9bad9234d8",
+    "category": "news",
+    "source": "github_trending",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "strength": 1,
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0c9bad9234d8",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 41946",
+    "strength": 2,
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e797420149bc",
+    "category": "news",
+    "source": "github_trending",
+    "description": "the LLM vulnerability scanner",
+    "strength": 1,
+    "url": "https://github.com/NVIDIA/garak",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e797420149bc",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 12121",
+    "strength": 2,
+    "url": "https://github.com/NVIDIA/garak",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0b0708c677ce",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right mode",
+    "strength": 1,
+    "url": "https://github.com/scenario-labs/skills",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0b0708c677ce",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 5860",
+    "strength": 2,
+    "url": "https://github.com/scenario-labs/skills",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "965015d717a8",
+    "category": "news",
+    "source": "github_trending",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research",
+    "strength": 1,
+    "url": "https://github.com/affaan-m/ECC",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "965015d717a8",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 326463",
+    "strength": 2,
+    "url": "https://github.com/affaan-m/ECC",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5d24b05cc04a",
+    "category": "news",
+    "source": "github_trending",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "strength": 1,
+    "url": "https://github.com/1jehuang/jcode",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5d24b05cc04a",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 23545",
+    "strength": 2,
+    "url": "https://github.com/1jehuang/jcode",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "988c6bbe819d",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A loc",
+    "strength": 1,
+    "url": "https://github.com/HuskerMinion/techo5",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "988c6bbe819d",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 1834",
+    "strength": 2,
+    "url": "https://github.com/HuskerMinion/techo5",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ba72d0f1f7d9",
+    "category": "news",
+    "source": "github_trending",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable",
+    "strength": 1,
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ba72d0f1f7d9",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 1275",
+    "strength": 2,
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "36cd9f410029",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Rune: Native UI framework",
+    "strength": 1,
+    "url": "https://github.com/anomalyco/rune",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "36cd9f410029",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 13715",
+    "strength": 2,
+    "url": "https://github.com/anomalyco/rune",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "cbbdc99bfcb6",
+    "category": "news",
+    "source": "github_trending",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inf",
+    "strength": 1,
+    "url": "https://github.com/deepseek-ai/3FS",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "cbbdc99bfcb6",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 11810",
+    "strength": 1,
+    "url": "https://github.com/deepseek-ai/3FS",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9c4dffaaf723",
+    "category": "news",
+    "source": "github_trending",
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system wit",
+    "strength": 1,
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9c4dffaaf723",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 78372",
+    "strength": 2,
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "886076a57d99",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At",
+    "strength": 1,
+    "url": "https://github.com/MengTo/Skills",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "886076a57d99",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 12710",
+    "strength": 1,
+    "url": "https://github.com/MengTo/Skills",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7c0560fcce25",
+    "category": "news",
+    "source": "github_trending",
+    "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c",
+    "strength": 1,
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a2bd84e38fd3",
+    "category": "news",
+    "source": "github_trending",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "strength": 1,
+    "url": "https://github.com/google/GNM",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5d804a3dbe8c",
+    "category": "news",
+    "source": "github_trending",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, vi",
+    "strength": 1,
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0c9bad9234d8",
+    "category": "news",
+    "source": "github_trending",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "strength": 1,
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e797420149bc",
+    "category": "news",
+    "source": "github_trending",
+    "description": "the LLM vulnerability scanner",
+    "strength": 1,
+    "url": "https://github.com/NVIDIA/garak",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0b0708c677ce",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right mode",
+    "strength": 1,
+    "url": "https://github.com/scenario-labs/skills",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9c4dffaaf723",
+    "category": "news",
+    "source": "github_trending",
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system wit",
+    "strength": 1,
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6abd079b3db3",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and Open",
+    "strength": 1,
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6abd079b3db3",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 6820",
+    "strength": 1,
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "783e827cd79f",
+    "category": "news",
+    "source": "github_trending",
+    "description": "No description",
+    "strength": 1,
+    "url": "https://github.com/google-research/harness2",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "783e827cd79f",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 31883",
+    "strength": 1,
+    "url": "https://github.com/google-research/harness2",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a7ac88bedeb6",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot s",
+    "strength": 1,
+    "url": "https://github.com/lcy362/agnes-video-generator",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a7ac88bedeb6",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 1269",
+    "strength": 1,
+    "url": "https://github.com/lcy362/agnes-video-generator",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2508f38ff6ab",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and",
+    "strength": 1,
+    "url": "https://github.com/p-e-w/heretic",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "2508f38ff6ab",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 49553",
+    "strength": 1,
+    "url": "https://github.com/p-e-w/heretic",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "40ad5a1d586c",
+    "category": "news",
+    "source": "github_trending",
+    "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Financ",
+    "strength": 1,
+    "url": "https://github.com/wilsonfreitas/awesome-quant",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "40ad5a1d586c",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 31621",
+    "strength": 1,
+    "url": "https://github.com/wilsonfreitas/awesome-quant",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "00bb2ab513fc",
+    "category": "news",
+    "source": "github_trending",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w",
+    "strength": 1,
+    "url": "https://github.com/NVIDIA/NOCA",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "00bb2ab513fc",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 6777",
+    "strength": 1,
+    "url": "https://github.com/NVIDIA/NOCA",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "11d10b2d96aa",
+    "category": "news",
+    "source": "github_trending",
+    "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and rel",
+    "strength": 1,
+    "url": "https://github.com/microsoft/agent-governance-toolkit",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "11d10b2d96aa",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 6830",
+    "strength": 1,
+    "url": "https://github.com/microsoft/agent-governance-toolkit",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d92317ec2e72",
+    "category": "news",
+    "source": "github_trending",
+    "description": "The open-source AI voice studio. Clone, dictate, create.",
+    "strength": 1,
+    "url": "https://github.com/jamiepine/voicebox",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d92317ec2e72",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 63422",
+    "strength": 1,
+    "url": "https://github.com/jamiepine/voicebox",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6b7ef5dd8114",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent a",
+    "strength": 1,
+    "url": "https://github.com/RinDig/icm-architect",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6b7ef5dd8114",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 14584",
+    "strength": 1,
+    "url": "https://github.com/RinDig/icm-architect",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "270544c042f8",
+    "category": "news",
+    "source": "github_trending",
+    "description": "all of the workflows of n8n i could find (also from the site itself)",
+    "strength": 1,
+    "url": "https://github.com/Zie619/n8n-workflows",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "270544c042f8",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 57675",
+    "strength": 1,
+    "url": "https://github.com/Zie619/n8n-workflows",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "965015d717a8",
+    "category": "news",
+    "source": "github_trending",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research",
+    "strength": 1,
+    "url": "https://github.com/affaan-m/ECC",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ba72d0f1f7d9",
+    "category": "news",
+    "source": "github_trending",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable",
+    "strength": 1,
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e13ad51f5866",
+    "category": "news",
+    "source": "github_trending",
+    "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, call",
+    "strength": 1,
+    "url": "https://github.com/InukaAsith/TwinDesk",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e13ad51f5866",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 7465",
+    "strength": 1,
+    "url": "https://github.com/InukaAsith/TwinDesk",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c28f97c7068a",
+    "category": "news",
+    "source": "github_trending",
+    "description": "LLM Frontend for Power Users.",
+    "strength": 1,
+    "url": "https://github.com/SillyTavern/SillyTavern",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c28f97c7068a",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 37037",
+    "strength": 1,
+    "url": "https://github.com/SillyTavern/SillyTavern",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5257f06b2d37",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+    "strength": 1,
+    "url": "https://github.com/is-a-dev/register",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5257f06b2d37",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 12204",
+    "strength": 1,
+    "url": "https://github.com/is-a-dev/register",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "59f170ca232e",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies",
+    "strength": 1,
+    "url": "https://github.com/remoteintech/remote-jobs",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "59f170ca232e",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 41442",
+    "strength": 1,
+    "url": "https://github.com/remoteintech/remote-jobs",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d4496c56380c",
+    "category": "news",
+    "source": "github_trending",
+    "description": "List of Permanent Free LLM APIs (API Keys)",
+    "strength": 1,
+    "url": "https://github.com/mnfst/awesome-free-llm-apis",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d4496c56380c",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 15638",
+    "strength": 1,
+    "url": "https://github.com/mnfst/awesome-free-llm-apis",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f798ac76e4d1",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "strength": 1,
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6f806e1028f5",
+    "category": "news",
+    "source": "github_trending",
+    "description": "The #1 Open Source Pentest Harness",
+    "strength": 1,
+    "url": "https://github.com/openhackai/OpenHack",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "3d74c33283ee",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+    "strength": 1,
+    "url": "https://github.com/pascalorg/editor",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "3d74c33283ee",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 26652",
+    "strength": 1,
+    "url": "https://github.com/pascalorg/editor",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "246942f19ccd",
+    "category": "news",
+    "source": "github_trending",
+    "description": "BookOrbit: Your Reading Space",
+    "strength": 1,
+    "url": "https://github.com/bookorbit/bookorbit",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "246942f19ccd",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 8771",
+    "strength": 1,
+    "url": "https://github.com/bookorbit/bookorbit",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "de9232ee56d8",
+    "category": "news",
+    "source": "github_trending",
+    "description": "High performance self-hosted photo and video management solution.",
+    "strength": 1,
+    "url": "https://github.com/immich-app/immich",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "de9232ee56d8",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 123491",
+    "strength": 1,
+    "url": "https://github.com/immich-app/immich",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "8973f436f45c",
+    "category": "news",
+    "source": "github_trending",
+    "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1",
+    "strength": 1,
+    "url": "https://github.com/tashfeenahmed/freellmapi",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "8973f436f45c",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 67954",
+    "strength": 1,
+    "url": "https://github.com/tashfeenahmed/freellmapi",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ef278f300b50",
+    "category": "news",
+    "source": "github_trending",
+    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "strength": 1,
+    "url": "https://github.com/ag-ui-protocol/ag-ui",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ef278f300b50",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 23711",
+    "strength": 1,
+    "url": "https://github.com/ag-ui-protocol/ag-ui",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "41c4de3927d3",
+    "category": "news",
+    "source": "github_trending",
+    "description": "TradingAgents: Towards Agentic Finance Research",
+    "strength": 1,
+    "url": "https://github.com/TauricResearch/TradingAgents",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "41c4de3927d3",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 127020",
+    "strength": 1,
+    "url": "https://github.com/TauricResearch/TradingAgents",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b54ca08b028e",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment —",
+    "strength": 1,
+    "url": "https://github.com/CodebuffAI/freebuff",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "b54ca08b028e",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 15028",
+    "strength": 1,
+    "url": "https://github.com/CodebuffAI/freebuff",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7b2d27b99fa2",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Invoke is a leading creative engine that uses image and video generation models to empower professio",
+    "strength": 1,
+    "url": "https://github.com/invoke-ai/InvokeAI",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7b2d27b99fa2",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 29445",
+    "strength": 1,
+    "url": "https://github.com/invoke-ai/InvokeAI",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0722480e4d94",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and he",
+    "strength": 1,
+    "url": "https://github.com/anthropics/claude-code",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0722480e4d94",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 160064",
+    "strength": 1,
+    "url": "https://github.com/anthropics/claude-code",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0d1def97906d",
+    "category": "news",
+    "source": "github_trending",
+    "description": "All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, pric",
+    "strength": 1,
+    "url": "https://github.com/qixing-jk/all-api-hub",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "0d1def97906d",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 5368",
+    "strength": 1,
+    "url": "https://github.com/qixing-jk/all-api-hub",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f1e33fc94a54",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sess",
+    "strength": 1,
+    "url": "https://github.com/thedotmack/claude-mem",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f1e33fc94a54",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 123774",
+    "strength": 1,
+    "url": "https://github.com/thedotmack/claude-mem",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "511cec6febf3",
+    "category": "news",
+    "source": "github_trending",
+    "description": "📺 Cross-platform IPTV player application with multiple features, such as support of m3u and m3u8 pla",
+    "strength": 1,
+    "url": "https://github.com/4gray/iptvnator",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "511cec6febf3",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 8156",
+    "strength": 1,
+    "url": "https://github.com/4gray/iptvnator",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a7113b6753fb",
+    "category": "news",
+    "source": "github_trending",
+    "description": "No description",
+    "strength": 1,
+    "url": "https://github.com/JimLiu/baoyu-skills",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a7113b6753fb",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 28617",
+    "strength": 1,
+    "url": "https://github.com/JimLiu/baoyu-skills",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1161a33eab94",
+    "category": "news",
+    "source": "github_trending",
+    "description": "An open-source, single-operator business command center: run a one-person operated company as AI-ass",
+    "strength": 1,
+    "url": "https://github.com/Bennettxai/FounderOS",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1161a33eab94",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 2104",
+    "strength": 1,
+    "url": "https://github.com/Bennettxai/FounderOS",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a8382c059c8b",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitor",
+    "strength": 1,
+    "url": "https://github.com/Pouzor/homelable",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "a8382c059c8b",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 6012",
+    "strength": 1,
+    "url": "https://github.com/Pouzor/homelable",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "825ba124e54f",
+    "category": "news",
+    "source": "github_trending",
+    "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+    "strength": 1,
+    "url": "https://github.com/can1357/oh-my-pi",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "825ba124e54f",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 41738",
+    "strength": 1,
+    "url": "https://github.com/can1357/oh-my-pi",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "69fb40279003",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Self-hosted iOS & Android simulator streaming for the whole team",
+    "strength": 1,
+    "url": "https://github.com/jo-duchan/tapflow",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "69fb40279003",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 2592",
+    "strength": 1,
+    "url": "https://github.com/jo-duchan/tapflow",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ac3a5566cea1",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust",
+    "strength": 1,
+    "url": "https://github.com/fastrepl/anarlog",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5d24b05cc04a",
+    "category": "news",
+    "source": "github_trending",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "strength": 1,
+    "url": "https://github.com/1jehuang/jcode",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "36cd9f410029",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Rune: Native UI framework",
+    "strength": 1,
+    "url": "https://github.com/anomalyco/rune",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6260e8e500fe",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for yo",
+    "strength": 1,
+    "url": "https://github.com/ardia-browser/ardia",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6260e8e500fe",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 5438",
+    "strength": 1,
+    "url": "https://github.com/ardia-browser/ardia",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5350c3e93c28",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of every",
+    "strength": 1,
+    "url": "https://github.com/apache/maka",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5350c3e93c28",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 6120",
+    "strength": 1,
+    "url": "https://github.com/apache/maka",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e4318ccdb69d",
+    "category": "news",
+    "source": "github_trending",
+    "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, t",
+    "strength": 1,
+    "url": "https://github.com/DayuanJiang/PecoFence",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e4318ccdb69d",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 1820",
+    "strength": 1,
+    "url": "https://github.com/DayuanJiang/PecoFence",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d6a11d8c7b90",
+    "category": "news",
+    "source": "github_trending",
+    "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, schedu",
+    "strength": 1,
+    "url": "https://github.com/tokio-rs/tokio",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d6a11d8c7b90",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 34137",
+    "strength": 1,
+    "url": "https://github.com/tokio-rs/tokio",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "19402f2c9106",
+    "category": "news",
+    "source": "github_trending",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and",
+    "strength": 1,
+    "url": "https://github.com/pbakaus/impeccable",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "19402f2c9106",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 129411",
+    "strength": 1,
+    "url": "https://github.com/pbakaus/impeccable",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5329349a8a46",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deplo",
+    "strength": 1,
+    "url": "https://github.com/zeroclaw-labs/zeroclaw",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5329349a8a46",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 33874",
+    "strength": 1,
+    "url": "https://github.com/zeroclaw-labs/zeroclaw",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e2c190cdd5a9",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof a",
+    "strength": 1,
+    "url": "https://github.com/fabio-rovai/open-ontologies",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e2c190cdd5a9",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 3498",
+    "strength": 1,
+    "url": "https://github.com/fabio-rovai/open-ontologies",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6e2ca02ac33a",
+    "category": "news",
+    "source": "github_trending",
+    "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dicta",
+    "strength": 1,
+    "url": "https://github.com/henjicc/say-it",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "6e2ca02ac33a",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 575",
+    "strength": 1,
+    "url": "https://github.com/henjicc/say-it",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7b368669b552",
+    "category": "news",
+    "source": "github_trending",
+    "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant",
+    "strength": 1,
+    "url": "https://github.com/shadijhade/glint",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7b368669b552",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 509",
+    "strength": 1,
+    "url": "https://github.com/shadijhade/glint",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "988c6bbe819d",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A loc",
+    "strength": 1,
+    "url": "https://github.com/HuskerMinion/techo5",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9ed3f93b2fee",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Meshery, the cloud native manager",
+    "strength": 1,
+    "url": "https://github.com/meshery/meshery",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9ed3f93b2fee",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 12624",
+    "strength": 1,
+    "url": "https://github.com/meshery/meshery",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9663c634e1fb",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models",
+    "strength": 1,
+    "url": "https://github.com/ollama/ollama",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "9663c634e1fb",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 191015",
+    "strength": 1,
+    "url": "https://github.com/ollama/ollama",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d4cea0fca817",
+    "category": "news",
+    "source": "github_trending",
+    "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss",
+    "strength": 1,
+    "url": "https://github.com/misakano7545/workbuddy2api-panel",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d4cea0fca817",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 2182",
+    "strength": 1,
+    "url": "https://github.com/misakano7545/workbuddy2api-panel",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d101898ab84a",
+    "category": "news",
+    "source": "github_trending",
+    "description": "An (experimental) CLI for the Gemini API",
+    "strength": 1,
+    "url": "https://github.com/google-gemini/gemini-api-cli",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "d101898ab84a",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 5589",
+    "strength": 1,
+    "url": "https://github.com/google-gemini/gemini-api-cli",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "94136b2df0c3",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel,",
+    "strength": 1,
+    "url": "https://github.com/MHSanaei/3x-ui",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "94136b2df0c3",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 52025",
+    "strength": 1,
+    "url": "https://github.com/MHSanaei/3x-ui",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "168d786020ff",
+    "category": "news",
+    "source": "github_trending",
+    "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+    "strength": 1,
+    "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "168d786020ff",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 2884",
+    "strength": 1,
+    "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "16027be2b575",
+    "category": "news",
+    "source": "github_trending",
+    "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any har",
+    "strength": 1,
+    "url": "https://github.com/mudler/LocalAI",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "16027be2b575",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 51064",
+    "strength": 1,
+    "url": "https://github.com/mudler/LocalAI",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f58c9e6856c9",
+    "category": "news",
+    "source": "github_trending",
+    "description": "The Prometheus monitoring system and time series database.",
+    "strength": 1,
+    "url": "https://github.com/prometheus/prometheus",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "f58c9e6856c9",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 68495",
+    "strength": 1,
+    "url": "https://github.com/prometheus/prometheus",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "53546612d1ad",
+    "category": "news",
+    "source": "github_trending",
+    "description": "GitHub's official MCP Server",
+    "strength": 1,
+    "url": "https://github.com/github/github-mcp-server",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "53546612d1ad",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 35464",
+    "strength": 1,
+    "url": "https://github.com/github/github-mcp-server",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "04a4017b5661",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+    "strength": 1,
+    "url": "https://github.com/etcd-io/etcd",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "04a4017b5661",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 52817",
+    "strength": 1,
+    "url": "https://github.com/etcd-io/etcd",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "08e526ac0d18",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Modern Docker Management, Designed for Everyone",
+    "strength": 1,
+    "url": "https://github.com/getarcaneapp/arcane",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "08e526ac0d18",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 11204",
+    "strength": 1,
+    "url": "https://github.com/getarcaneapp/arcane",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e5f4c873a825",
+    "category": "news",
+    "source": "github_trending",
+    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers,",
+    "strength": 1,
+    "url": "https://github.com/JuliusBrussee/caveman",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "e5f4c873a825",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 128141",
+    "strength": 1,
+    "url": "https://github.com/JuliusBrussee/caveman",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "30ff1f8f044a",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Open Source Continuous File Synchronization",
+    "strength": 1,
+    "url": "https://github.com/syncthing/syncthing",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "30ff1f8f044a",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 91984",
+    "strength": 1,
+    "url": "https://github.com/syncthing/syncthing",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "8323a93a508b",
+    "category": "news",
+    "source": "github_trending",
+    "description": "Streaming replication for SQLite.",
+    "strength": 1,
+    "url": "https://github.com/benbjohnson/litestream",
+    "dedupe_key": null,
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "8323a93a508b",
+    "category": "github",
+    "source": "github_trending",
+    "description": "GitHub 스타 14837",
+    "strength": 1,
+    "url": "https://github.com/benbjohnson/litestream",
+    "dedupe_key": "github-stars",
+    "sources": [
+      "github_trending"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c090384d0f23",
+    "category": "news",
+    "source": "news:TechCrunch",
+    "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creat",
+    "strength": 1,
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "dedupe_key": null,
+    "sources": [
+      "news:TechCrunch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "c090384d0f23",
+    "category": "news",
+    "source": "news:TechCrunch",
+    "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creat",
+    "strength": 1,
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "dedupe_key": "",
+    "sources": [
+      "news:TechCrunch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "085966b73403",
+    "category": "news",
+    "source": "news:TechCrunch",
+    "description": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for m",
+    "strength": 1,
+    "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+    "dedupe_key": null,
+    "sources": [
+      "news:TechCrunch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "085966b73403",
+    "category": "news",
+    "source": "news:TechCrunch",
+    "description": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for m",
+    "strength": 1,
+    "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+    "dedupe_key": "",
+    "sources": [
+      "news:TechCrunch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7ea1c75f260d",
+    "category": "funding_round",
+    "source": "news:TechCrunch",
+    "description": "투자 유치: 시드(Seed) 2,500만 달러",
+    "strength": 1,
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "dedupe_key": "round:SEED",
+    "sources": [
+      "news:TechCrunch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7ea1c75f260d",
+    "category": "product_launch",
+    "source": "news:TechCrunch",
+    "description": "제품 출시: Earendil releases Pi Roam, an open source agentic operating system Earendil, the",
+    "strength": 1,
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "dedupe_key": "product",
+    "sources": [
+      "news:TechCrunch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "7ea1c75f260d",
+    "category": "news",
+    "source": "news:TechCrunch",
+    "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched P",
+    "strength": 1,
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "dedupe_key": "",
+    "sources": [
+      "news:TechCrunch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "540f20ce5eaf",
+    "category": "news",
+    "source": "news:TechCrunch",
+    "description": "\"If it replaces human creativity, then there's a problem.\"",
+    "strength": 1,
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "dedupe_key": null,
+    "sources": [
+      "news:TechCrunch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "540f20ce5eaf",
+    "category": "news",
+    "source": "news:TechCrunch",
+    "description": "\"If it replaces human creativity, then there's a problem.\"",
+    "strength": 1,
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "dedupe_key": "",
+    "sources": [
+      "news:TechCrunch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "cb00dcd04a43",
+    "category": "hiring",
+    "source": "news:Ars Technica",
+    "description": "채용: Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
+    "strength": 1,
+    "url": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
+    "dedupe_key": "hiring",
+    "sources": [
+      "news:Ars Technica"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "cb00dcd04a43",
+    "category": "news",
+    "source": "news:Ars Technica",
+    "description": "\n                        25-year-old accused of stalking employees at coffee shop and in an \"aggress",
+    "strength": 1,
+    "url": "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
+    "dedupe_key": "",
+    "sources": [
+      "news:Ars Technica"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1d402ca92ef2",
+    "category": "news",
+    "source": "news:Ars Technica",
+    "description": "The PC sales slump \"more than offset” AI boom gains, shareholders say.",
+    "strength": 1,
+    "url": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+    "dedupe_key": null,
+    "sources": [
+      "news:Ars Technica"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "1d402ca92ef2",
+    "category": "news",
+    "source": "news:Ars Technica",
+    "description": "\n                        The PC sales slump \"more than offset” AI boom gains, shareholders say. \n   ",
+    "strength": 1,
+    "url": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
+    "dedupe_key": "",
+    "sources": [
+      "news:Ars Technica"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ac0290c15d6e",
+    "category": "product_launch",
+    "source": "news:The Verge",
+    "description": "제품 출시: Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "strength": 1,
+    "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "dedupe_key": "product",
+    "sources": [
+      "news:The Verge"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ac0290c15d6e",
+    "category": "news",
+    "source": "news:The Verge",
+    "description": "\n\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\n<figure>\n\n<img alt=\"\" data-caption=\"\" data-portal-copyright=\"Photo: Amelia Holo",
+    "strength": 1,
+    "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "dedupe_key": "",
+    "sources": [
+      "news:The Verge"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "14d80ab061ef",
+    "category": "news",
+    "source": "market_watch",
+    "description": "팔라듐 (Palladium): 902 (2026-12-22 (전일 903.9, -0.21%))",
+    "strength": 1,
+    "url": "https://finance.yahoo.com/quote/PA=F",
+    "dedupe_key": null,
+    "sources": [
+      "market_watch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5b3738de84e1",
+    "category": "news",
+    "source": "market_watch",
+    "description": "백금 (Platinum): 1308.8 (2026-12-22 (전일 1316.2, -0.56%))",
+    "strength": 1,
+    "url": "https://finance.yahoo.com/quote/PL=F",
+    "dedupe_key": null,
+    "sources": [
+      "market_watch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "5a580e14acc5",
+    "category": "news",
+    "source": "market_watch",
+    "description": "금 (Gold): 3617.3 (2026-12-22 (전일 3635.9, -0.51%))",
+    "strength": 1,
+    "url": "https://finance.yahoo.com/quote/GC=F",
+    "dedupe_key": null,
+    "sources": [
+      "market_watch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "8dda26ba649f",
+    "category": "news",
+    "source": "market_watch",
+    "description": "은 (Silver): 41.67 (2026-12-22 (전일 41.92, -0.60%))",
+    "strength": 1,
+    "url": "https://finance.yahoo.com/quote/SI=F",
+    "dedupe_key": null,
+    "sources": [
+      "market_watch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "ac7b60a76a65",
+    "category": "news",
+    "source": "market_watch",
+    "description": "서부텍사스산 원유 (WTI): 81.66 (2026-12-22 (전일 81.94, -0.34%))",
+    "strength": 1,
+    "url": "https://finance.yahoo.com/quote/CL=F",
+    "dedupe_key": null,
+    "sources": [
+      "market_watch"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "entity_id": "256f3ad6656a",
+    "category": "news",
+    "source": "market_watch",
+    "description": "구리 (Copper): 5.46 (2026-12-22 (전일 5.42, +0.74%))",
+    "strength": 1,
+    "url": "https://finance.yahoo.com/quote/HG=F",
+    "dedupe_key": null,
+    "sources": [
+      "market_watch"
+    ],
+    "date": "2026-12-22"
   }
 ]
